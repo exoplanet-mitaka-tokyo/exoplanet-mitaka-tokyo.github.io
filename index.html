@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="ja" data-lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>系外惑星研究 in 三鷹</title>
+<meta name="claude:search" content="A bilingual (Japanese/English) website for an exoplanet research group in Mitaka, Tokyo, aimed at researchers. It lists group members in a photo grid with research themes and personal links, filterable by affiliation, and a list of recent papers. Plain academic layout in white with serif headings, like a university lab homepage.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Source+Serif+4:opsz,wght@8..60,600&family=Inter:wght@400;500;600&family=Noto+Sans+JP:wght@400;500;700&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#10191e);--ink:light-dark(#121212,#e8edf0);--mut:light-dark(#5b6670,#9aa8b2);--line:light-dark(#d9e1e6,#2a3a44);--pan:light-dark(#e3ecf0,#172630);--acc:light-dark(#2e6f8e,#7fb6d1);--red:#e3120b}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.65 Inter,"Noto Sans JP",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Source Serif 4","Noto Sans JP",Georgia,serif;font-weight:600;line-height:1.15;margin:0}
+h2{font-size:clamp(26px,3.4vw,34px);margin-bottom:20px}
+a{color:var(--acc)}a:hover{text-decoration-thickness:2px}
+.w{max-width:1240px;margin:0 auto;padding:0 clamp(16px,4vw,40px)}
+section{padding:0 0 56px}
+section>.w{border-top:1px solid var(--line);padding-top:56px}
+html[data-lang=ja] [lang=en],html[data-lang=en] [lang=ja]{display:none}
+html{scroll-padding-top:72px}.scroll{overflow-x:auto}
+button{font:inherit;cursor:pointer}:focus-visible{outline:2px solid var(--acc);outline-offset:2px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+header{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line)}
+header .w{display:flex;align-items:center;gap:16px;min-height:60px;flex-wrap:wrap}
+.brand{font-weight:600;text-decoration:none;color:#1d3b2a;line-height:1.2;background:#dff1e4;border:1px solid #b9dfc4;border-radius:10px;padding:7px 14px}
+:root[data-theme=dark] .brand{background:#1e3527;border-color:#2f5a3f;color:#d6efdd}@media(prefers-color-scheme:dark){:root:not([data-theme=light]) .brand{background:#1e3527;border-color:#2f5a3f;color:#d6efdd}}
+.brand small{display:block;font-weight:400;color:var(--mut);font-size:13px}
+nav{display:flex;gap:4px;margin-left:auto;flex-wrap:wrap}
+nav a{color:var(--ink);text-decoration:none;padding:10px 10px;font-size:15px}
+nav a:hover{color:var(--acc)}
+#lg{border:1px solid var(--line);background:none;color:var(--ink);border-radius:6px;min-height:40px;padding:0 12px;font-size:14px}
+</style>
+<header><div class="w">
+  <a class="brand" href="#top"><span lang="ja">系外惑星研究 in 三鷹</span><span lang="en">Exoplanet Research in Mitaka</span></a>
+  <nav>
+    <a href="#members"><span lang="ja">研究者</span><span lang="en">People</span></a>
+    <a href="#research"><span lang="ja">研究</span><span lang="en">Research</span></a>
+    <a href="#links"><span lang="ja">リンク・アクセス</span><span lang="en">Links &amp; Access</span></a>
+  </nav>
+  <button id="lg" type="button" aria-label="Switch language">English</button>
+</div></header>
+
+<style>
+#top{padding:32px 0 8px}
+#top>.w{border:0;padding-top:0}
+#top .box{color:#fff;border-radius:12px;padding:clamp(32px,6vw,72px) clamp(20px,4vw,48px);
+  background:linear-gradient(90deg,rgb(8 20 16/.62) 0%,rgb(8 20 16/.42) 55%,rgb(8 20 16/.12) 100%),url(images/title-bg.jpg) center/cover no-repeat}
+#top h1{font-size:clamp(32px,4.6vw,52px);line-height:1.05;margin-bottom:18px;color:#fff;text-shadow:0 2px 14px rgb(0 0 0/.6)}
+#top p{margin:0 0 12px;font-size:17px;text-shadow:0 1px 3px rgb(0 0 0/.7),0 0 12px rgb(0 0 0/.45)}
+#top .note{font-size:13px;color:rgb(255 255 255/.8)}
+.org{list-style:none;padding:0;margin:24px 0 20px;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),340px));gap:16px 32px}
+.org a{height:100%}.org .ar{margin-left:auto}
+.org a{display:flex;align-items:center;gap:14px;min-height:56px;padding:10px 18px 10px 16px;background:rgb(255 255 255/.92);color:#121212;text-decoration:none;border:1px solid var(--line);border-left:4px solid var(--acc);border-radius:6px;transition:border-color .15s,box-shadow .15s,transform .15s}
+.org a:hover{border-color:var(--acc);box-shadow:0 4px 14px rgb(0 0 0/.08);transform:translateY(-1px)}
+.org b{display:block;font-weight:600;line-height:1.25}.org small{display:block;color:#5b6670;font-size:12.5px}
+.org .ar{margin-left:6px;color:#2e6f8e;font-size:18px;transition:transform .15s}.org a:hover .ar{transform:translateX(3px)}
+
+</style>
+<section id="top"><div class="w">
+  <div class="box">
+    <h1><span lang="ja">系外惑星研究 in 三鷹</span><span lang="en">Exoplanet Research in Mitaka, Tokyo, Japan</span></h1>
+    <p lang="ja">国立天文台科学研究部およびアストロバイオロジーセンターに所属する、系外惑星研究者のグループです。<br>
+      東京都三鷹市の国立天文台三鷹キャンパスを拠点にしています。</p>
+    <p lang="en">We are exoplanet researchers affiliated with the NAOJ Division of Science and the Astrobiology Center, based at the NAOJ Mitaka Campus in Mitaka, Tokyo.</p>
+    <ul class="org">
+      <li><a href="https://sci.nao.ac.jp/main/"><span><b lang="ja">国立天文台科学研究部</b><b lang="en">NAOJ Division of Science</b><small>sci.nao.ac.jp</small></span><span class="ar" aria-hidden="true">→</span></a></li>
+      <li><a href="https://www.abc-nins.jp/"><span><b lang="ja">アストロバイオロジーセンター</b><b lang="en">Astrobiology Center</b><small>abc-nins.jp</small></span><span class="ar" aria-hidden="true">→</span></a></li>
+    </ul>
+    <p class="note"><span lang="ja">※研究者一覧と研究成果は仮のサンプルです。</span><span lang="en">Note: people and papers are placeholders.</span></p>
+  </div>
+</div></section>
+
+<style>
+.bar{display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin:0 0 16px}
+.chip{border:1px solid var(--line);background:none;color:var(--ink);border-radius:999px;min-height:36px;padding:0 14px;font-size:14px}
+.chip[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.grp{margin-bottom:36px}.grp h3{font-size:20px;margin-bottom:14px;padding-bottom:6px;border-bottom:1px solid var(--line)}
+.mem{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,270px),1fr));gap:22px 24px}
+.p{display:grid;grid-template-columns:88px minmax(0,1fr);gap:14px;align-items:start}
+.p img,.p .ph{width:88px;height:110px;object-fit:cover;border-radius:4px;background:var(--pan)}
+.ph{display:grid;place-items:center;font:600 26px "Source Serif 4",serif;color:var(--mut)}
+.p .n{font-weight:600;line-height:1.3}.p .n a{color:var(--ink);text-decoration:none;border-bottom:1px solid var(--line)}.p .n a:hover{color:var(--acc)}
+.p .r{font-size:13px;color:var(--mut);margin-bottom:4px}.p .th{font-size:14px;line-height:1.5}
+.p .tg{display:flex;gap:4px;flex-wrap:wrap;margin-top:6px}.p .tg span{font-size:12px;background:var(--pan);padding:1px 7px;border-radius:4px}
+</style>
+<section id="members"><div class="w">
+  <h2><span lang="ja">研究者</span><span lang="en">People</span></h2>
+  <div class="bar" id="memf" role="group" aria-label="Filter people by affiliation"></div>
+  <div id="mlist"></div>
+</div></section>
+
+<style>
+.pap{list-style:none;padding:0;margin:0}.pap li{display:grid;grid-template-columns:7.5em minmax(0,1fr);gap:12px;padding:12px 0;border-bottom:1px solid var(--line)}
+.pap .d{color:var(--mut);font-size:14px;font-variant-numeric:tabular-nums}.pap .t{font-weight:600;line-height:1.4}.pap .t a{color:var(--ink)}
+.pap .a{font-size:14px}.pap .a b{font-weight:600}.pap .j{font-size:14px;color:var(--mut)}
+#morep{margin-top:14px}
+@media(max-width:600px){.pap li{grid-template-columns:minmax(0,1fr);gap:2px}}
+</style>
+<section id="research"><div class="w">
+  <h2><span lang="ja">研究</span><span lang="en">Research</span></h2>
+  <p style="margin:-8px 0 16px;color:var(--mut);font-size:14px"><span lang="ja">ここに載っている研究者が著者に含まれる新着論文（太字）</span><span lang="en">Recent papers by the people listed here (in bold)</span></p>
+  <ul class="pap" id="plist"></ul>
+  <button class="chip" id="morep" type="button" hidden><span lang="ja">さらに表示</span><span lang="en">Show more</span></button>
+</div></section>
+
+<style>
+.lk{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:40px}
+@media(max-width:560px){.lk{grid-template-columns:minmax(0,1fr)}}
+.lk ul{list-style:none;padding:0;margin:0}.lk li{padding:8px 0;border-bottom:1px solid var(--line)}
+footer{padding:0 0 28px;color:var(--mut);font-size:13px}footer .w{border-top:1px solid var(--line);padding-top:28px}
+</style>
+<section id="links"><div class="w lk">
+  <div><h2><span lang="ja">関連リンク</span><span lang="en">Links</span></h2><ul id="llist"></ul></div>
+  <div><h2><span lang="ja">アクセス</span><span lang="en">Access</span></h2><div id="contact"></div></div>
+</div></section>
+<footer><div class="w"><span lang="ja">最終更新</span><span lang="en">Last updated</span>: <span id="upd"></span></div></footer>
+
+<script src="data.js"></script>
+<script src="members.js"></script>
+<script>
+{
+const S=window.SITE||{members:[],seminars:[],series:[],topics:[],groups:[],papers:[],links:[],contact:{}};
+S.affiliations=S.affiliations||[];
+{ /* members.js のテキストを読み取る */
+  const norm=v=>String(v||'').trim().toLowerCase();
+  const pick=(list,v)=>{const n=norm(v);return list.find(x=>[x.id,x.name_ja,x.name_en,...(x.keys||[])].some(k=>norm(k)===n))};
+  const K={'区分':'group','名前':'name_ja','name':'name_en','職位':'position_ja','position':'position_en','所属':'aff','テーマ':'theme_ja','theme':'theme_en','url':'url','写真':'photo'};
+  const txt=window.MEMBERS_TEXT;
+  if(typeof txt==='string') S.members=txt.split(/\n\s*\n/).map(b=>{const m={};
+    for(const line of b.split('\n')){const i=line.search(/[:：]/);if(i<0)continue;const k=K[norm(line.slice(0,i))];if(k)m[k]=line.slice(i+1).trim()}
+    if(!m.name_ja&&!m.name_en)return null;
+    const g=pick(S.groups,m.group);m.group=g?g.id:(S.groups[S.groups.length-1]||{}).id;
+    m.affiliations=String(m.aff||'').split(/[,、，/]/).map(a=>pick(S.affiliations,a)).filter(Boolean).map(a=>a.id);
+    if(m.photo&&!/[\/:]/.test(m.photo))m.photo='photos/'+m.photo;
+    return m}).filter(Boolean);
+  S.members=S.members||[];
+}
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const B=(o,k)=>`<span lang="ja">${esc(o[k+'_ja']||o[k+'_en'])}</span><span lang="en">${esc(o[k+'_en']||o[k+'_ja'])}</span>`;
+const root=document.documentElement, $=id=>document.getElementById(id);
+
+/* language */
+let lang='ja';try{lang=localStorage.getItem('lang')||(navigator.language.startsWith('ja')?'ja':'en')}catch(e){}
+const setLang=l=>{lang=l;root.dataset.lang=l;root.lang=l;$('lg').textContent=l==='ja'?'English':'日本語';try{localStorage.setItem('lang',l)}catch(e){}};
+$('lg').addEventListener('click',()=>setLang(lang==='ja'?'en':'ja'));setLang(lang);
+
+/* dates */
+const today=new Date();today.setHours(0,0,0,0);
+const pd=s=>{const[y,m,d]=s.split('-').map(Number);return new Date(y,m-1,d)};
+const wd={ja:'日月火水木金土',en:['Sun','Mon','Tue','Wed','Thu','Fri','Sat']};
+const fmt=s=>{const d=pd(s);return `<span lang="ja">${d.getFullYear()}/${d.getMonth()+1}/${d.getDate()}（${wd.ja[d.getDay()]}）</span><span lang="en">${wd.en[d.getDay()]}, ${d.toLocaleDateString('en-GB',{day:'numeric',month:'short',year:'numeric'})}</span>`};
+
+/* members */
+const tp=Object.fromEntries(S.affiliations.map(t=>[t.id,t]));
+let mf='all';
+const ini=m=>esc((m.name_en||'?').split(/\s+/).map(w=>w[0]).join('').slice(0,2));
+const card=m=>`<div class="p">
+${m.photo?`<img src="${esc(m.photo)}" alt="" loading="lazy">`:`<div class="ph" aria-hidden="true">${ini(m)}</div>`}
+<div><div class="n">${m.url?`<a href="${esc(m.url)}">${B(m,'name')}</a>`:B(m,'name')}</div>
+<div class="r">${B(m,'position')}</div><div class="th">${B(m,'theme')}</div>
+<div class="tg">${(m.affiliations||[]).map(t=>tp[t]?`<span>${B(tp[t],'name')}</span>`:'').join('')}</div></div></div>`;
+const drawMem=()=>{
+  $('mlist').innerHTML=S.groups.map(g=>{const ms=S.members.filter(m=>m.group===g.id&&(mf==='all'||(m.affiliations||[]).includes(mf)));
+    return ms.length?`<div class="grp"><h3>${B(g,'name')}</h3><div class="mem">${ms.map(card).join('')}</div></div>`:''}).join('');
+  document.querySelectorAll('#memf .chip').forEach(b=>b.setAttribute('aria-pressed',b.dataset.k===mf));
+};
+$('memf').innerHTML=[{id:'all',name_ja:'すべて',name_en:'All'},...S.affiliations].map(x=>`<button class="chip" type="button" data-k="${esc(x.id)}">${B(x,'name')}</button>`).join('');
+$('memf').addEventListener('click',e=>{const b=e.target.closest('.chip');if(b){mf=b.dataset.k;drawMem()}});
+drawMem();
+
+/* research, links, contact */
+const mnames=new Set(S.members.flatMap(m=>[m.name_en,m.name_ja]).filter(Boolean));
+const au=p=>(p.authors||[]).map(x=>mnames.has(x)?`<b>${esc(x)}</b>`:esc(x)).join(', ')+(p.et_al?' et al.':'');
+const paps=[...(S.papers||[])].sort((a,b)=>b.date.localeCompare(a.date));
+let shown=15;
+const drawPap=()=>{
+  $('plist').innerHTML=paps.slice(0,shown).map(p=>`<li><span class="d">${esc(p.date)}</span><div><div class="t">${p.url?`<a href="${esc(p.url)}">${esc(p.title)}</a>`:esc(p.title)}</div><div class="a">${au(p)}</div><div class="j">${esc(p.journal||'')}</div></div></li>`).join('');
+  $('morep').hidden=paps.length<=shown;
+};
+$('morep').addEventListener('click',()=>{shown+=15;drawPap()});
+drawPap();
+$('llist').innerHTML=S.links.map(l=>`<li><a href="${esc(l.url)}">${B(l,'name')}</a></li>`).join('');
+$('contact').innerHTML=`<p>${B(S.contact,'address')}</p>`;
+$('upd').textContent=S.updated||'';
+}
+</script>
+</body>
+</html>
