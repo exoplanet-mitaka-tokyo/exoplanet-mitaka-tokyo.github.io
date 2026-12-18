@@ -15,7 +15,7 @@
 *{box-sizing:border-box;min-width:0}
 body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.65 Inter,"Noto Sans JP",system-ui,sans-serif;overflow-x:clip}
 h1,h2,h3{font-family:"Source Serif 4","Noto Sans JP",Georgia,serif;font-weight:600;line-height:1.15;margin:0}
-h2{font-size:clamp(26px,3.4vw,34px);margin-bottom:20px}h2::before{content:"";display:inline-block;width:1.25em;height:1.25em;margin-right:.35em;vertical-align:-.22em;background:var(--ink);-webkit-mask:url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%2024%2024%22%3E%3Cpath%20d%3D%22M16.961%2013.733A7.5%207.5%200%201%201%2010.267%207.039A5.300%205.300%200%200%200%2016.961%2013.733Z%22/%3E%3Ccircle%20cx%3D%2215.3%22%20cy%3D%228.7%22%20r%3D%223.2%22%20fill%3D%22none%22%20stroke%3D%22black%22%20stroke-width%3D%221.6%22/%3E%3C/svg%3E") center/contain no-repeat;mask:url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%2024%2024%22%3E%3Cpath%20d%3D%22M16.961%2013.733A7.5%207.5%200%201%201%2010.267%207.039A5.300%205.300%200%200%200%2016.961%2013.733Z%22/%3E%3Ccircle%20cx%3D%2215.3%22%20cy%3D%228.7%22%20r%3D%223.2%22%20fill%3D%22none%22%20stroke%3D%22black%22%20stroke-width%3D%221.6%22/%3E%3C/svg%3E") center/contain no-repeat}
+h2{font-size:clamp(26px,3.4vw,34px);margin-bottom:20px}.hm{display:inline-block;width:1.25em;height:1.25em;margin-right:.35em;vertical-align:-.22em;fill:currentColor;flex:none}
 a{color:var(--acc)}a:hover{text-decoration-thickness:2px}
 .w{max-width:1240px;margin:0 auto;padding:0 clamp(16px,4vw,40px)}
 section{padding:0 0 56px}
@@ -106,7 +106,7 @@ nav a:hover{color:var(--acc)}
 @media(max-width:700px){.sem thead{display:none}.sem tr{display:grid;padding:12px 0;border-bottom:1px solid var(--line)}.sem td{border:0;padding:2px 0}}
 </style>
 <section id="seminars"><div class="w">
-  <h2><span lang="ja">セミナー等</span><span lang="en">Seminars</span></h2>
+  <h2><svg class="hm" viewBox="0 0 24 24" aria-hidden="true"><path d="M16.961 13.733A7.5 7.5 0 1 1 10.267 7.039A5.300 5.300 0 0 0 16.961 13.733Z"/><circle cx="15.3" cy="8.7" r="3.2" fill="none" stroke="currentColor" stroke-width="1.6"/></svg><span lang="ja">セミナー等</span><span lang="en">Seminars</span></h2>
   <h3 class="semh"><span lang="ja">惑星セミナー</span><span lang="en">Planet seminar</span></h3>
   <table class="sem"><thead><tr>
     <th><span lang="ja">日時</span><span lang="en">Date</span></th>
@@ -129,7 +129,7 @@ nav a:hover{color:var(--acc)}
 .p .tg{display:flex;gap:4px;flex-wrap:wrap;margin-top:6px}.p .tg span{font-size:12px;background:var(--pan);padding:1px 7px;border-radius:4px}
 </style>
 <section id="members"><div class="w">
-  <h2><span lang="ja">研究者</span><span lang="en">People</span></h2>
+  <h2><svg class="hm" viewBox="0 0 24 24" aria-hidden="true"><path d="M16.961 13.733A7.5 7.5 0 1 1 10.267 7.039A5.300 5.300 0 0 0 16.961 13.733Z"/><circle cx="15.3" cy="8.7" r="3.2" fill="none" stroke="currentColor" stroke-width="1.6"/></svg><span lang="ja">研究者</span><span lang="en">People</span></h2>
   <div class="bar" id="memf" role="group" aria-label="Filter people by affiliation"></div>
   <div id="mlist"></div>
 </div></section>
@@ -142,7 +142,7 @@ nav a:hover{color:var(--acc)}
 @media(max-width:600px){.pap li{grid-template-columns:minmax(0,1fr);gap:2px}}
 </style>
 <section id="research"><div class="w">
-  <h2><span lang="ja">研究</span><span lang="en">Research</span></h2>
+  <h2><svg class="hm" viewBox="0 0 24 24" aria-hidden="true"><path d="M16.961 13.733A7.5 7.5 0 1 1 10.267 7.039A5.300 5.300 0 0 0 16.961 13.733Z"/><circle cx="15.3" cy="8.7" r="3.2" fill="none" stroke="currentColor" stroke-width="1.6"/></svg><span lang="ja">研究</span><span lang="en">Research</span></h2>
   <p style="margin:-8px 0 16px;color:var(--mut);font-size:14px"><span lang="ja">ここに載っている研究者が著者に含まれる新着論文（太字）</span><span lang="en">Recent papers by the people listed here (in bold)</span></p>
   <ul class="pap" id="plist"></ul>
   <a class="more" id="morep" href="papers.html"><span lang="ja">論文の一覧を見る</span><span lang="en">Full list of papers</span> <span id="papn"></span> →</a>
@@ -155,8 +155,8 @@ nav a:hover{color:var(--acc)}
 footer{padding:0 0 28px;color:var(--mut);font-size:13px}footer .w{border-top:1px solid var(--line);padding-top:28px}
 </style>
 <section id="links"><div class="w lk">
-  <div><h2><span lang="ja">関連リンク</span><span lang="en">Links</span></h2><ul id="llist"></ul></div>
-  <div><h2><span lang="ja">アクセス</span><span lang="en">Access</span></h2><div id="contact"></div></div>
+  <div><h2><svg class="hm" viewBox="0 0 24 24" aria-hidden="true"><path d="M16.961 13.733A7.5 7.5 0 1 1 10.267 7.039A5.300 5.300 0 0 0 16.961 13.733Z"/><circle cx="15.3" cy="8.7" r="3.2" fill="none" stroke="currentColor" stroke-width="1.6"/></svg><span lang="ja">関連リンク</span><span lang="en">Links</span></h2><ul id="llist"></ul></div>
+  <div><h2><svg class="hm" viewBox="0 0 24 24" aria-hidden="true"><path d="M16.961 13.733A7.5 7.5 0 1 1 10.267 7.039A5.300 5.300 0 0 0 16.961 13.733Z"/><circle cx="15.3" cy="8.7" r="3.2" fill="none" stroke="currentColor" stroke-width="1.6"/></svg><span lang="ja">アクセス</span><span lang="en">Access</span></h2><div id="contact"></div></div>
 </div></section>
 <footer><div class="w"><span lang="ja">最終更新</span><span lang="en">Last updated</span>: <span id="upd"></span></div></footer>
 
