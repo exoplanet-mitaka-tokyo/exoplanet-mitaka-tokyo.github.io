@@ -1,11 +1,12 @@
 <!DOCTYPE html>
 <html lang="ja" data-lang="ja">
 <head>
-<meta name="robots" content="noindex, nofollow">
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>系外惑星研究 in 三鷹</title>
-<meta name="claude:search" content="A bilingual (Japanese/English) website for an exoplanet research group in Mitaka, Tokyo, aimed at researchers. It lists group members in a photo grid with research themes and personal links, filterable by affiliation, and a list of recent papers. Plain academic layout in white with serif headings, like a university lab homepage.">
+<!-- TEST-VERSION: 公開前に削除（検索エンジンに載せない設定） -->
+<meta name="robots" content="noindex, nofollow">
+<title>[テスト版] 惑星形成・系外惑星研究 in 三鷹</title>
+<meta name="claude:search" content="A bilingual (Japanese/English) website for a planet formation and exoplanet research group in Mitaka, Tokyo, aimed at researchers. It lists group members in a photo grid with research themes and personal links, filterable by topic, and shows upcoming and past seminars split by date. Plain academic layout in white with serif headings, like a university lab homepage.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Source+Serif+4:opsz,wght@8..60,600&family=Inter:wght@400;500;600&family=Noto+Sans+JP:wght@400;500;700&display=swap">
 <style>
@@ -14,7 +15,7 @@
 *{box-sizing:border-box;min-width:0}
 body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.65 Inter,"Noto Sans JP",system-ui,sans-serif;overflow-x:clip}
 h1,h2,h3{font-family:"Source Serif 4","Noto Sans JP",Georgia,serif;font-weight:600;line-height:1.15;margin:0}
-h2{font-size:clamp(26px,3.4vw,34px);margin-bottom:20px}
+h2{font-size:clamp(26px,3.4vw,34px);margin-bottom:20px}h2::before{content:"";display:inline-block;width:1.25em;height:1.25em;margin-right:.35em;vertical-align:-.22em;background:var(--ink);-webkit-mask:url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%2024%2024%22%3E%3Cmask%20id%3D%22m%22%3E%3Crect%20width%3D%2224%22%20height%3D%2224%22%20fill%3D%22white%22/%3E%3Ccircle%20cx%3D%2215.3%22%20cy%3D%228.7%22%20r%3D%225.3%22%20fill%3D%22black%22/%3E%3C/mask%3E%3Ccircle%20cx%3D%229.5%22%20cy%3D%2214.5%22%20r%3D%227.5%22%20mask%3D%22url%28%23m%29%22/%3E%3Ccircle%20cx%3D%2215.3%22%20cy%3D%228.7%22%20r%3D%223.2%22%20fill%3D%22none%22%20stroke%3D%22black%22%20stroke-width%3D%221.6%22/%3E%3C/svg%3E") center/contain no-repeat;mask:url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%2024%2024%22%3E%3Cmask%20id%3D%22m%22%3E%3Crect%20width%3D%2224%22%20height%3D%2224%22%20fill%3D%22white%22/%3E%3Ccircle%20cx%3D%2215.3%22%20cy%3D%228.7%22%20r%3D%225.3%22%20fill%3D%22black%22/%3E%3C/mask%3E%3Ccircle%20cx%3D%229.5%22%20cy%3D%2214.5%22%20r%3D%227.5%22%20mask%3D%22url%28%23m%29%22/%3E%3Ccircle%20cx%3D%2215.3%22%20cy%3D%228.7%22%20r%3D%223.2%22%20fill%3D%22none%22%20stroke%3D%22black%22%20stroke-width%3D%221.6%22/%3E%3C/svg%3E") center/contain no-repeat}
 a{color:var(--acc)}a:hover{text-decoration-thickness:2px}
 .w{max-width:1240px;margin:0 auto;padding:0 clamp(16px,4vw,40px)}
 section{padding:0 0 56px}
@@ -26,15 +27,16 @@ button{font:inherit;cursor:pointer}:focus-visible{outline:2px solid var(--acc);o
 </style>
 </head>
 <body>
-<div style="background:#c0392b;color:#fff;text-align:center;padding:8px;font-size:14px;">
-  このページは準備中のテスト版です。内容は正式なものではありません。<br>
-  This is a test version under construction. The content is not official.
-</div>
+<!-- TEST-VERSION: 公開前にここから削除 -->
+<style>.testbar{background:light-dark(#fff3cd,#3d3418);color:light-dark(#664d03,#ffe08a);border-bottom:1px solid light-dark(#f0d58a,#6b5a20);font-size:13px;text-align:center;padding:6px 12px}</style>
+<div class="testbar" role="note"><b lang="ja">テスト版</b><b lang="en">Test version</b> — <span lang="ja">掲載内容は確認中のため、正確でない情報を含む場合があります。</span><span lang="en">Content is under review and may contain inaccuracies.</span></div>
+<!-- TEST-VERSION: ここまで削除 -->
+
 <style>
 header{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line)}
 header .w{display:flex;align-items:center;gap:16px;min-height:60px;flex-wrap:wrap}
-.brand{font-weight:600;text-decoration:none;color:#1d3b2a;line-height:1.2;background:#dff1e4;border:1px solid #b9dfc4;border-radius:10px;padding:7px 14px}
-:root[data-theme=dark] .brand{background:#1e3527;border-color:#2f5a3f;color:#d6efdd}@media(prefers-color-scheme:dark){:root:not([data-theme=light]) .brand{background:#1e3527;border-color:#2f5a3f;color:#d6efdd}}
+.brand{font-weight:600;text-decoration:none;color:#fff;line-height:1.2;background:#2e6f8e;border:1px solid #2e6f8e;border-radius:10px;padding:7px 14px}
+
 .brand small{display:block;font-weight:400;color:var(--mut);font-size:13px}
 nav{display:flex;gap:4px;margin-left:auto;flex-wrap:wrap}
 nav a{color:var(--ink);text-decoration:none;padding:10px 10px;font-size:15px}
@@ -42,8 +44,9 @@ nav a:hover{color:var(--acc)}
 #lg{border:1px solid var(--line);background:none;color:var(--ink);border-radius:6px;min-height:40px;padding:0 12px;font-size:14px}
 </style>
 <header><div class="w">
-  <a class="brand" href="#top"><span lang="ja">系外惑星研究 in 三鷹</span><span lang="en">Exoplanet Research in Mitaka</span></a>
+  <a class="brand" href="#top"><span lang="ja">惑星形成・系外惑星研究 in 三鷹</span><span lang="en">Planet Formation &amp; Exoplanet Research in Mitaka</span></a>
   <nav>
+    <a href="#seminars"><span lang="ja">セミナー</span><span lang="en">Seminars</span></a>
     <a href="#members"><span lang="ja">研究者</span><span lang="en">People</span></a>
     <a href="#research"><span lang="ja">研究</span><span lang="en">Research</span></a>
     <a href="#links"><span lang="ja">リンク・アクセス</span><span lang="en">Links &amp; Access</span></a>
@@ -69,23 +72,54 @@ nav a:hover{color:var(--acc)}
 </style>
 <section id="top"><div class="w">
   <div class="box">
-    <h1><span lang="ja">系外惑星研究 in 三鷹</span><span lang="en">Exoplanet Research in Mitaka, Tokyo, Japan</span></h1>
-    <p lang="ja">国立天文台科学研究部およびアストロバイオロジーセンターに所属する、系外惑星研究者のグループです。<br>
+    <h1><span lang="ja">惑星形成・系外惑星研究 in 三鷹</span><span lang="en">Planet Formation and Exoplanet Research in Mitaka, Tokyo, Japan</span></h1>
+    <p lang="ja">国立天文台科学研究部およびアストロバイオロジーセンターに所属する、惑星形成・系外惑星研究者のグループです。<br>
       東京都三鷹市の国立天文台三鷹キャンパスを拠点にしています。</p>
-    <p lang="en">We are exoplanet researchers affiliated with the NAOJ Division of Science and the Astrobiology Center, based at the NAOJ Mitaka Campus in Mitaka, Tokyo.</p>
+    <p lang="en">We are planet formation and exoplanet researchers affiliated with the NAOJ Division of Science (DoS) and the Astrobiology Center (ABC), based at the NAOJ Mitaka Campus in Mitaka, Tokyo.</p>
     <ul class="org">
       <li><a href="https://sci.nao.ac.jp/main/"><span><b lang="ja">国立天文台科学研究部</b><b lang="en">NAOJ Division of Science</b><small>sci.nao.ac.jp</small></span><span class="ar" aria-hidden="true">→</span></a></li>
       <li><a href="https://www.abc-nins.jp/"><span><b lang="ja">アストロバイオロジーセンター</b><b lang="en">Astrobiology Center</b><small>abc-nins.jp</small></span><span class="ar" aria-hidden="true">→</span></a></li>
     </ul>
-    <p class="note"><span lang="ja">※研究者一覧と研究成果は仮のサンプルです。</span><span lang="en">Note: people and papers are placeholders.</span></p>
   </div>
 </div></section>
 
 <style>
+.sem{width:100%;border-collapse:collapse;font-size:15px}
+.sem th{text-align:left;font-weight:500;color:var(--mut);font-size:13px;padding:8px 12px 8px 0;border-bottom:1px solid var(--ink)}
+.sem td{padding:14px 12px 14px 0;border-bottom:1px solid var(--line);vertical-align:top}
+.sem .d{white-space:nowrap;font-variant-numeric:tabular-nums}
+.sem .ti{font-weight:600}
+.kind{display:inline-block;font-size:12px;padding:2px 8px;border-radius:4px;background:var(--pan);white-space:nowrap}
+.sem details{margin-top:6px;color:var(--mut);font-size:14px;white-space:pre-line;max-width:80ch}.sem summary{cursor:pointer;color:var(--acc)}
 .bar{display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin:0 0 16px}
 .chip{border:1px solid var(--line);background:none;color:var(--ink);border-radius:999px;min-height:36px;padding:0 14px;font-size:14px}
 .chip[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
-.grp{margin-bottom:36px}.grp h3{font-size:20px;margin-bottom:14px;padding-bottom:6px;border-bottom:1px solid var(--line)}
+.semh{font-size:20px;margin:32px 0 14px;padding-bottom:6px;border-bottom:1px solid var(--line)}
+.series{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px;margin:0}
+@media(max-width:600px){.series{grid-template-columns:minmax(0,1fr)}}
+.series div{border-left:3px solid var(--acc);padding:2px 0 2px 12px;font-size:14px}
+.series b{display:block;font-size:16px;margin-bottom:2px}
+.yr td{font-weight:600;padding-top:22px;border-bottom:1px solid var(--ink)}
+.host{font-size:13px;color:var(--mut)}.wd{font-size:12px;color:var(--red);border:1px solid;border-radius:4px;padding:0 6px;margin-left:6px}
+.ask{margin-top:22px;font-size:15px}
+
+@media(max-width:700px){.sem thead{display:none}.sem tr{display:grid;padding:12px 0;border-bottom:1px solid var(--line)}.sem td{border:0;padding:2px 0}}
+</style>
+<section id="seminars"><div class="w">
+  <h2><span lang="ja">セミナー等</span><span lang="en">Seminars</span></h2>
+  <h3 class="semh"><span lang="ja">惑星セミナー</span><span lang="en">Planet seminar</span></h3>
+  <table class="sem"><thead><tr>
+    <th><span lang="ja">日時</span><span lang="en">Date</span></th>
+    <th><span lang="ja">講演者・タイトル</span><span lang="en">Speaker / Title</span></th>
+    <th><span lang="ja">場所</span><span lang="en">Place</span></th>
+  </tr></thead><tbody id="up"></tbody></table>
+  <a class="more" href="seminars.html"><span lang="ja">過去のセミナーを見る</span><span lang="en">Past seminars</span> <span id="pastn"></span> →</a>
+  <h3 class="semh"><span lang="ja">その他の定期的な活動</span><span lang="en">Other regular activities</span></h3>
+  <div class="series" id="series"></div>
+</div></section>
+
+<style>
+.grp{margin-bottom:12px}.grp h3{font-size:20px;margin:28px 0 14px;padding-bottom:6px;border-bottom:1px solid var(--line)}
 .mem{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,270px),1fr));gap:22px 24px}
 .p{display:grid;grid-template-columns:88px minmax(0,1fr);gap:14px;align-items:start}
 .p img,.p .ph{width:88px;height:110px;object-fit:cover;border-radius:4px;background:var(--pan)}
@@ -102,16 +136,16 @@ nav a:hover{color:var(--acc)}
 
 <style>
 .pap{list-style:none;padding:0;margin:0}.pap li{display:grid;grid-template-columns:7.5em minmax(0,1fr);gap:12px;padding:12px 0;border-bottom:1px solid var(--line)}
-.pap .d{color:var(--mut);font-size:14px;font-variant-numeric:tabular-nums}.pap .t{font-weight:600;line-height:1.4}.pap .t a{color:var(--ink)}
+.pap .d{color:var(--mut);font-size:14px;font-variant-numeric:tabular-nums}.pap .t{font-weight:600;line-height:1.4}.pap .t a{color:var(--ink);text-decoration:none}.pap .t a:hover{color:var(--acc)}
 .pap .a{font-size:14px}.pap .a b{font-weight:600}.pap .j{font-size:14px;color:var(--mut)}
-#morep{margin-top:14px}
+.more{display:inline-flex;align-items:center;gap:8px;margin-top:16px;padding:10px 16px;border:1px solid var(--line);border-radius:999px;color:var(--ink);text-decoration:none;font-size:15px}.more:hover{border-color:var(--acc);color:var(--acc)}
 @media(max-width:600px){.pap li{grid-template-columns:minmax(0,1fr);gap:2px}}
 </style>
 <section id="research"><div class="w">
   <h2><span lang="ja">研究</span><span lang="en">Research</span></h2>
   <p style="margin:-8px 0 16px;color:var(--mut);font-size:14px"><span lang="ja">ここに載っている研究者が著者に含まれる新着論文（太字）</span><span lang="en">Recent papers by the people listed here (in bold)</span></p>
   <ul class="pap" id="plist"></ul>
-  <button class="chip" id="morep" type="button" hidden><span lang="ja">さらに表示</span><span lang="en">Show more</span></button>
+  <a class="more" id="morep" href="papers.html"><span lang="ja">論文の一覧を見る</span><span lang="en">Full list of papers</span> <span id="papn"></span> →</a>
 </div></section>
 
 <style>
@@ -128,6 +162,8 @@ footer{padding:0 0 28px;color:var(--mut);font-size:13px}footer .w{border-top:1px
 
 <script src="data.js"></script>
 <script src="members.js"></script>
+<script src="papers.js"></script>
+<script src="seminars.js"></script>
 <script>
 {
 const S=window.SITE||{members:[],seminars:[],series:[],topics:[],groups:[],papers:[],links:[],contact:{}};
@@ -145,6 +181,25 @@ S.affiliations=S.affiliations||[];
     if(m.photo&&!/[\/:]/.test(m.photo))m.photo='photos/'+m.photo;
     return m}).filter(Boolean);
   S.members=S.members||[];
+  /* papers.js */
+  const PK={'日付':'date','タイトル':'title','著者':'authors','雑誌':'journal','url':'url'};
+  const pt=window.PAPERS_TEXT;
+  S.papers=typeof pt!=='string'?[]:pt.split(/\n\s*\n/).map(b=>{const p={};
+    for(const line of b.split('\n')){const i=line.search(/[:：]/);if(i<0)continue;const k=PK[norm(line.slice(0,i))];if(k)p[k]=line.slice(i+1).trim()}
+    const m=String(p.date||'').match(/(\d{4})\D+(\d{1,2})(?:\D+(\d{1,2}))?/);if(!m||!p.title)return null;
+    p.date=`${m[1]}-${m[2].padStart(2,'0')}`+(m[3]?`-${m[3].padStart(2,'0')}`:'');
+    let a=String(p.authors||'').split(/\s*,\s*/).filter(Boolean);
+    if(a.length&&/^et\.?\s*al\.?$/i.test(a[a.length-1])){a.pop();p.et_al=true}
+    p.authors=a;return p}).filter(Boolean);
+  /* seminars.js */
+  const SK={'日付':'date','時間':'time','種類':'series','講演者':'speaker','所属':'affiliation','タイトル':'title','場所':'place','担当':'host','備考':'note','スライド':'slides','アブストラクト':'abstract'};
+  const st=window.SEMINARS_TEXT;
+  S.seminars=typeof st!=='string'?[]:st.split(/\n\s*\n/).map(b=>{const s={};let last=null;
+    for(const line of b.split('\n')){const i=line.search(/[:：]/);const k=i>0?SK[line.slice(0,i).trim()]:null;
+      if(k){s[k]=line.slice(i+1).trim();last=k}else if(last&&line.trim())s[last]+='\n'+line.trim()}
+    const m=String(s.date||'').match(/(\d{4})\D+(\d{1,2})\D+(\d{1,2})/);if(!m)return null;
+    s.date=`${m[1]}-${m[2].padStart(2,'0')}-${m[3].padStart(2,'0')}`;
+    const x=pick(S.series,s.series);s.series=x?x.id:s.series;return s}).filter(Boolean);
 }
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const B=(o,k)=>`<span lang="ja">${esc(o[k+'_ja']||o[k+'_en'])}</span><span lang="en">${esc(o[k+'_en']||o[k+'_ja'])}</span>`;
@@ -160,9 +215,29 @@ const today=new Date();today.setHours(0,0,0,0);
 const pd=s=>{const[y,m,d]=s.split('-').map(Number);return new Date(y,m-1,d)};
 const wd={ja:'日月火水木金土',en:['Sun','Mon','Tue','Wed','Thu','Fri','Sat']};
 const fmt=s=>{const d=pd(s);return `<span lang="ja">${d.getFullYear()}/${d.getMonth()+1}/${d.getDate()}（${wd.ja[d.getDay()]}）</span><span lang="en">${wd.en[d.getDay()]}, ${d.toLocaleDateString('en-GB',{day:'numeric',month:'short',year:'numeric'})}</span>`};
+const ser=Object.fromEntries(S.series.map(x=>[x.id,x]));
+
+/* seminars */
+const sems=S.seminars.filter(s=>s.series==='planet').sort((a,b)=>a.date.localeCompare(b.date)||(a.time||'').localeCompare(b.time||''));
+const up=sems.filter(s=>pd(s.date)>=today), past=sems.filter(s=>pd(s.date)<today).reverse();
+const row=s=>`<tr data-k="${esc(s.series)}"><td class="d">${fmt(s.date)}<br>${esc(s.time||'')}</td>
+<td><div>${esc(s.speaker)}${s.affiliation?` <span style="color:var(--mut)">(${esc(s.affiliation)})</span>`:''}${s.note?`<span class="wd">${esc(s.note)}</span>`:''}</div>
+<div class="ti">${esc(s.title||'TBA')}</div>${s.abstract?`<details><summary>Abstract</summary>${esc(s.abstract)}</details>`:''}${s.slides?` <a href="${esc(s.slides)}">Slides</a>`:''}</td>
+<td>${esc(s.place||'')}${s.host?`<div class="host"><span lang="ja">担当</span><span lang="en">Host</span>: ${esc(s.host)}</div>`:''}</td></tr>`;
+const yrRows=a=>{let y='',h='';for(const s of a){const yy=s.date.slice(0,4);if(yy!==y){y=yy;h+=`<tr class="yr"><td colspan="3">${yy}</td></tr>`}h+=row(s)}return h};
+const drawSem=()=>{
+  const u=up,p=past;
+  $('up').innerHTML=u.length?u.map(row).join(''):`<tr><td colspan="3"><span lang="ja">予定されているセミナーはありません。</span><span lang="en">No upcoming seminars.</span></td></tr>`;
+  $('pastn').textContent=`(${p.length})`;
+};
+drawSem();
+$('series').innerHTML=S.series.filter(x=>x.id!=='planet').map(x=>`<div><b>${B(x,'name')}</b>${B(x,'desc')}${x.when_ja||x.when_en?`<br><span style="color:var(--mut)">${B(x,'when')}</span>`:''}</div>`).join('');
 
 /* members */
 const tp=Object.fromEntries(S.affiliations.map(t=>[t.id,t]));
+const TOP=[{id:'t-pf',name_ja:'惑星形成',name_en:'Planet formation'},{id:'t-ex',name_ja:'系外惑星',name_en:'Exoplanets'}];
+const cat=m=>String(m.theme_ja||'').split(/[：:]/)[0];
+const hit=(m,k)=>{const t=TOP.find(x=>x.id===k);return t?cat(m).includes(t.name_ja):(m.affiliations||[]).includes(k)};
 let mf='all';
 const ini=m=>esc((m.name_en||'?').split(/\s+/).map(w=>w[0]).join('').slice(0,2));
 const card=m=>`<div class="p">
@@ -171,11 +246,11 @@ ${m.photo?`<img src="${esc(m.photo)}" alt="" loading="lazy">`:`<div class="ph" a
 <div class="r">${B(m,'position')}</div><div class="th">${B(m,'theme')}</div>
 <div class="tg">${(m.affiliations||[]).map(t=>tp[t]?`<span>${B(tp[t],'name')}</span>`:'').join('')}</div></div></div>`;
 const drawMem=()=>{
-  $('mlist').innerHTML=S.groups.map(g=>{const ms=S.members.filter(m=>m.group===g.id&&(mf==='all'||(m.affiliations||[]).includes(mf)));
+  $('mlist').innerHTML=S.groups.map(g=>{const ms=S.members.filter(m=>m.group===g.id&&(mf==='all'||hit(m,mf)));
     return ms.length?`<div class="grp"><h3>${B(g,'name')}</h3><div class="mem">${ms.map(card).join('')}</div></div>`:''}).join('');
   document.querySelectorAll('#memf .chip').forEach(b=>b.setAttribute('aria-pressed',b.dataset.k===mf));
 };
-$('memf').innerHTML=[{id:'all',name_ja:'すべて',name_en:'All'},...S.affiliations].map(x=>`<button class="chip" type="button" data-k="${esc(x.id)}">${B(x,'name')}</button>`).join('');
+$('memf').innerHTML=[{id:'all',name_ja:'すべて',name_en:'All'},...S.affiliations,...TOP].map(x=>`<button class="chip" type="button" data-k="${esc(x.id)}">${B(x,'name')}</button>`).join('');
 $('memf').addEventListener('click',e=>{const b=e.target.closest('.chip');if(b){mf=b.dataset.k;drawMem()}});
 drawMem();
 
@@ -183,12 +258,11 @@ drawMem();
 const mnames=new Set(S.members.flatMap(m=>[m.name_en,m.name_ja]).filter(Boolean));
 const au=p=>(p.authors||[]).map(x=>mnames.has(x)?`<b>${esc(x)}</b>`:esc(x)).join(', ')+(p.et_al?' et al.':'');
 const paps=[...(S.papers||[])].sort((a,b)=>b.date.localeCompare(a.date));
-let shown=15;
+const shown=5;
 const drawPap=()=>{
   $('plist').innerHTML=paps.slice(0,shown).map(p=>`<li><span class="d">${esc(p.date)}</span><div><div class="t">${p.url?`<a href="${esc(p.url)}">${esc(p.title)}</a>`:esc(p.title)}</div><div class="a">${au(p)}</div><div class="j">${esc(p.journal||'')}</div></div></li>`).join('');
-  $('morep').hidden=paps.length<=shown;
+  $('papn').textContent=`(${paps.length})`;
 };
-$('morep').addEventListener('click',()=>{shown+=15;drawPap()});
 drawPap();
 $('llist').innerHTML=S.links.map(l=>`<li><a href="${esc(l.url)}">${B(l,'name')}</a></li>`).join('');
 $('contact').innerHTML=`<p>${B(S.contact,'address')}</p>`;
