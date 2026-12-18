@@ -188,6 +188,28 @@ URL:
 写真: 
 
 区分: 学生
+名前: Gabriel Teixeira Guimarães
+Name: Gabriel Teixeira Guimarães
+職位: 総研大 天文科学コース D3
+Position: Doctor's student (D3), SOKENDAI
+所属: 科学研究部
+テーマ: 惑星形成：惑星系の軌道安定性、衛星の軌道力学
+Theme: Planet formation: orbital stability of planetary systems, satellite dynamics
+URL: 
+写真: 
+
+区分: 学生
+名前: 神原 祐樹
+Name: Yuki Kambara
+職位: 東京大学 天文学専攻 D3
+Position: Doctor's student (D3), Astronomy, University of Tokyo
+所属: 科学研究部
+テーマ: 惑星形成：微惑星リングからの原始惑星形成
+Theme: Planet formation: growth of protoplanets in planetesimal rings
+URL: 
+写真: 
+
+区分: 学生
 名前: 北出 直也
 Name: Naoya Kitade
 職位: 総研大 天文科学コース D1
@@ -195,6 +217,17 @@ Position: Doctor's student (D1), SOKENDAI
 所属: 科学研究部
 テーマ: 惑星形成：原始惑星系円盤の輻射輸送
 Theme: Planet formation: radiative transfer in protoplanetary disks
+URL: 
+写真: 
+
+区分: 学生
+名前: 石田 侑一郎
+Name: Yuichiro Ishida
+職位: 東京大学 天文学専攻 D1
+Position: Doctor's student (D1), Astronomy, University of Tokyo
+所属: 科学研究部
+テーマ: 惑星形成：巨大衝突段階を予測する機械学習モデル
+Theme: Planet formation: machine-learning models of the giant impact stage
 URL: 
 写真: 
 
@@ -228,6 +261,17 @@ Position: Master's student (M2), SOKENDAI
 所属: ABC
 テーマ: 惑星形成：ダスト成長、計算アルゴリズム
 Theme: Planet formation: dust evolution, computational algorithm
+URL: 
+写真: 
+
+区分: 学生
+名前: Xingyi Guo
+Name: Xingyi Guo
+職位: 東京大学 天文学専攻 M2
+Position: Master's student (M2), Astronomy, University of Tokyo
+所属: 科学研究部
+テーマ: 
+Theme: 
 URL: 
 写真: 
 
