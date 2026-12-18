@@ -226,8 +226,8 @@ Name: Yuichiro Ishida
 職位: 東京大学 天文学専攻 D1
 Position: Doctor's student (D1), Astronomy, University of Tokyo
 所属: 科学研究部
-テーマ: 惑星形成：巨大衝突段階を予測する機械学習モデル
-Theme: Planet formation: machine-learning models of the giant impact stage
+テーマ: 惑星形成：巨大衝突、機械学習モデル
+Theme: Planet formation: giant impact stage, machine-learning models
 URL: 
 写真: 
 
