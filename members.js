@@ -258,7 +258,7 @@ URL:
 Name: Taichi Watanabe
 職位: 総研大 天文科学コース M2
 Position: Master's student (M2), SOKENDAI
-所属: ABC
+所属: 科学研究部
 テーマ: 惑星形成：ダスト成長、計算アルゴリズム
 Theme: Planet formation: dust evolution, computational algorithm
 URL: 
@@ -302,7 +302,7 @@ URL:
 Name: Hiroki Kitagawa
 職位: 総研大 天文科学コース M1
 Position: Master's student (M1), SOKENDAI
-所属: ABC
+所属: 科学研究部
 テーマ: 惑星形成
 Theme: Planet formation
 URL: 
