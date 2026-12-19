@@ -164,6 +164,7 @@ footer{padding:0 0 28px;color:var(--mut);font-size:13px}footer .w{border-top:1px
 
 <script src="data.js"></script>
 <script src="members.js"></script>
+<script src="former-members.js"></script>
 <script src="papers.js"></script>
 <script src="seminars.js"></script>
 <script>
@@ -256,7 +257,7 @@ $('memf').addEventListener('click',e=>{const b=e.target.closest('.chip');if(b){m
 drawMem();
 
 /* research, links, contact */
-const mnames=new Set(S.members.flatMap(m=>[m.name_en,m.name_ja]).filter(Boolean));
+const mnames=new Set([...S.members.flatMap(m=>[m.name_en,m.name_ja]).filter(Boolean),...String(window.FORMER_MEMBERS_TEXT||'').split('\n').map(l=>l.trim()).filter(l=>l&&!l.startsWith('#'))]); /* 以前のメンバー（former-members.js）も太字に */
 const au=p=>(p.authors||[]).map(x=>mnames.has(x)?`<b>${esc(x)}</b>`:esc(x)).join(', ')+(p.et_al?' et al.':'');
 const paps=[...(S.papers||[])].sort((a,b)=>b.date.localeCompare(a.date));
 const shown=5;

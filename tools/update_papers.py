@@ -17,6 +17,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 MEMBERS = ROOT / "members.js"
+FORMER = ROOT / "former-members.js"   # 以前のメンバー（検索はしないが、著者欄では表記をそろえる）
 PAPERS = ROOT / "papers.js"
 EXCLUDE = ROOT / "tools" / "papers-exclude.txt"
 
@@ -47,6 +48,14 @@ def member_names():
         if m and m.group(1).strip():
             out.append(m.group(1).strip())
     return out
+
+
+def former_names():
+    if not FORMER.exists():
+        return []
+    m = re.search(r"`(.*)`", FORMER.read_text(encoding="utf-8"), flags=re.S)
+    lines = (m.group(1) if m else "").splitlines()
+    return [l.strip() for l in lines if l.strip() and not l.strip().startswith("#")]
 
 
 def same_person(arxiv_name, member):
@@ -177,7 +186,7 @@ def main():
             continue
         pub = datetime.fromisoformat(e.find("a:published", NS).text.replace("Z", "+00:00"))
         found[aid] = {"date": pub, "title": clean(e.find("a:title", NS).text),
-                      "authors": format_authors(authors, members), "who": hit}
+                      "authors": format_authors(authors, members + former_names()), "who": hit}
 
     if not found:
         print("no new papers")

@@ -80,6 +80,7 @@ footer{padding:0 0 28px;color:var(--mut);font-size:13px}footer .w{border-top:1px
 
 <script src="data.js"></script>
 <script src="members.js"></script>
+<script src="former-members.js"></script>
 <script src="papers.js"></script>
 <script>
 {
@@ -91,7 +92,7 @@ const setLang=l=>{lang=l;root.dataset.lang=l;root.lang=l;$('lg').textContent=l==
 $('lg').addEventListener('click',()=>setLang(lang==='ja'?'en':'ja'));setLang(lang);
 const norm=v=>String(v||'').trim().toLowerCase();
 /* 研究者の名前（太字用） */
-const mnames=new Set(String(window.MEMBERS_TEXT||'').split('\n').map(l=>l.match(/^\s*(名前|Name)\s*[:：]\s*(.+)$/i)).filter(Boolean).map(m=>m[2].trim()));
+const mnames=new Set(String(window.MEMBERS_TEXT||'').split('\n').map(l=>l.match(/^\s*(名前|Name)\s*[:：]\s*(.+)$/i)).filter(Boolean).map(m=>m[2].trim()).concat(String(window.FORMER_MEMBERS_TEXT||'').split('\n').map(l=>l.trim()).filter(l=>l&&!l.startsWith('#')))); /* 以前のメンバー（former-members.js）も太字に */
 /* papers.js */
 const PK={'日付':'date','タイトル':'title','著者':'authors','雑誌':'journal','url':'url'};
 const paps=String(window.PAPERS_TEXT||'').split(/\n\s*\n/).map(b=>{const p={};
