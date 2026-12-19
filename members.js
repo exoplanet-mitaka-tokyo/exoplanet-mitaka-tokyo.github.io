@@ -50,8 +50,8 @@ Name: Masahiro Ikoma
 職位: 教授／アストロバイオロジーセンター長
 Position: Professor / Director, Astrobiology Center
 所属: 科学研究部, ABC
-テーマ: 系外惑星・惑星形成：惑星形成・進化理論、系外惑星大気、Ariel計画
-Theme: Exoplanets & planet formation: planet formation and evolution theory, exoplanet atmospheres, Ariel mission
+テーマ: 系外惑星・惑星形成：大気形成、惑星進化、種族合成モデル、Ariel計画
+Theme: Exoplanets & planet formation: formation of atmospheres, planet evoluiton, population synthesis model, Ariel mission
 URL: https://researchmap.jp/m_ikoma
 写真: 
 
