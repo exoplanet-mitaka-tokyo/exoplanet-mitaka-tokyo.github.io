@@ -55,9 +55,6 @@ If git reports a "conflict", contact an owner rather than trying to fix it alone
 
 ## Maintenance notes
 
-- **Make sure to run `git pull` before editing locally.**
-  The weekly GitHub Actions job (every Monday) may have updated `papers.js` on GitHub.
-
 - **When a new member joins:**
   Add a new block to `members.js` (copy an existing block and edit it; separate blocks with a blank line).
   - `区分` is the group: 教員 / 研究員 (or ポスドク) / 学生.
