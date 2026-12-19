@@ -32,7 +32,7 @@ URL: https://arxiv.org/abs/2612.24344
 
 日付: 2026/12/15
 タイトル: The difficulty of collisional compression of dust aggregates: An energetic view based on compaction work
-著者: Akimasa Kataoka, Misako Tatsuuma, Taichi Watanabe, Naoya Kitade, Takahiro Ueda, et al.
+著者: Akimasa Kataoka, Misako Tatsuuma, Taichi K. Watanabe, Naoya Kitade, Takahiro Ueda, et al.
 雑誌: arXiv:2612.23618
 URL: https://arxiv.org/abs/2612.23618
 
@@ -228,6 +228,12 @@ URL: https://arxiv.org/abs/2607.24418
 雑誌: A&A 714, A241 (2026)
 URL: https://arxiv.org/abs/2607.22169
 
+日付: 2026/7/22
+タイトル: One cluster, two clusters, no cluster? -- The curious case of HSC 2686 and Lynga 3
+著者: Andreas Ritter, Quentin A. Parker, Xizhe Xie, Xingyi Guo
+雑誌: arXiv:2607.19735
+URL: https://arxiv.org/abs/2607.19735
+
 日付: 2026/07/14
 タイトル: MORFEO: Advancing Towards Final Design
 著者: Lorenzo Busoni, Guido Agapito, Marco Bonaglia, …, Masahiro Ikoma, et al.
@@ -263,6 +269,12 @@ URL: https://arxiv.org/abs/2607.03866
 著者: Nancy Y. Kiang, Christopher Gisriel, Robert E. Blankenship, …, Yuka Fujii, et al.
 雑誌: arXiv:2607.03106
 URL: https://arxiv.org/abs/2607.03106
+
+日付: 2026/7/3
+タイトル: Revisiting the dynamics of the Prometheus-Pandora system
+著者: Demétrio Tadeu Ceccatto, Nelson Callegari, Gabriel Teixeira Guimarães
+雑誌: Planet. Space Sci., 278-279, 106304
+URL: https://doi.org/10.1016/j.pss.2026.106304
 
 日付: 2026/06/26
 タイトル: Demographics of planet-forming disks with the SKAO
@@ -356,7 +368,7 @@ URL: https://arxiv.org/abs/2605.20835
 
 日付: 2026/05/18
 タイトル: A fast tree algorithm for multi-component coagulation equation
-著者: Taichi Watanabe, Akimasa Kataoka
+著者: Taichi K. Watanabe, Akimasa Kataoka
 雑誌: arXiv:2605.18353
 URL: https://arxiv.org/abs/2605.18353
 

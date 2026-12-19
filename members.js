@@ -226,8 +226,8 @@ Name: Yuichiro Ishida
 職位: 東京大学 天文学専攻 D1
 Position: Doctor's student (D1), Astronomy, University of Tokyo
 所属: 科学研究部
-テーマ: 惑星形成：巨大衝突、機械学習モデル
-Theme: Planet formation: giant impact stage, machine-learning models
+テーマ: 惑星形成：巨大衝突段階を予測する機械学習モデル
+Theme: Planet formation: machine-learning models of the giant impact stage
 URL: 
 写真: 
 
@@ -255,10 +255,10 @@ URL:
 
 区分: 学生
 名前: 渡邊 太一
-Name: Taichi Watanabe
+Name: Taichi K. Watanabe
 職位: 総研大 天文科学コース M2
 Position: Master's student (M2), SOKENDAI
-所属: 科学研究部
+所属: ABC
 テーマ: 惑星形成：ダスト成長、計算アルゴリズム
 Theme: Planet formation: dust evolution, computational algorithm
 URL: 
@@ -302,7 +302,7 @@ URL:
 Name: Hiroki Kitagawa
 職位: 総研大 天文科学コース M1
 Position: Master's student (M1), SOKENDAI
-所属: 科学研究部
+所属: ABC
 テーマ: 惑星形成
 Theme: Planet formation
 URL: 
