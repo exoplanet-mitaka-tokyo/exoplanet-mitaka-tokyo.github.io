@@ -74,7 +74,7 @@ nav a:hover{color:var(--acc)}
 </style>
 <section id="top"><div class="w">
   <div class="box">
-    <h1><span lang="ja">惑星形成・系外惑星研究 in 三鷹</span><span lang="en">Planet Formation and Exoplanet Research in Mitaka, Tokyo, Japan</span></h1>
+    <h1><span lang="ja">惑星形成・系外惑星研究 in 三鷹</span><span lang="en">Planet Formation and Exoplanet Research<br>in Mitaka, Tokyo, Japan</span></h1>
     <p lang="ja">国立天文台科学研究部およびアストロバイオロジーセンターに所属する、惑星形成・系外惑星研究者のグループです。<br>
       東京都三鷹市の国立天文台三鷹キャンパスを拠点にしています。</p>
     <p lang="en">We are planet formation and exoplanet researchers affiliated with the NAOJ Division of Science (DoS) and the Astrobiology Center (ABC), based at the NAOJ Mitaka Campus in Mitaka, Tokyo.</p>
@@ -115,7 +115,7 @@ nav a:hover{color:var(--acc)}
     <th><span lang="ja">講演者・タイトル</span><span lang="en">Speaker / Title</span></th>
     <th><span lang="ja">場所</span><span lang="en">Place</span></th>
   </tr></thead><tbody id="up"></tbody></table>
-  <a class="more" href="seminars.html"><span lang="ja">過去のセミナーを見る</span><span lang="en">Past seminars</span> <span id="pastn"></span> →</a>
+  <a class="more" href="seminars.html"><span lang="ja">過去のセミナーを見る</span><span lang="en">Past seminars</span> →</a>
   <h3 class="semh"><span lang="ja">その他の定期的な活動</span><span lang="en">Other regular activities</span></h3>
   <div class="series" id="series"></div>
 </div></section>
@@ -145,9 +145,9 @@ nav a:hover{color:var(--acc)}
 </style>
 <section id="research"><div class="w">
   <h2><svg class="hm" viewBox="0 0 24 24" aria-hidden="true"><path d="M16.961 13.733A7.5 7.5 0 1 1 10.267 7.039A5.300 5.300 0 0 0 16.961 13.733Z"/><circle cx="15.3" cy="8.7" r="3.2" fill="none" stroke="currentColor" stroke-width="1.6"/></svg><span lang="ja">研究</span><span lang="en">Research</span></h2>
-  <p style="margin:-8px 0 16px;color:var(--mut);font-size:14px"><span lang="ja">ここに載っている研究者が著者に含まれる新着論文です。</span><span lang="en">Recent papers by the people listed here (in bold)</span></p>
+  <p style="margin:-8px 0 16px;color:var(--mut);font-size:14px"><span lang="ja">ここに載っている研究者が著者に含まれる新着論文です。arXivへの投稿に基づき自動更新しています。</span><span lang="en">Recent papers by the people listed here, updated automatically from arXiv submissions.</span></p>
   <ul class="pap" id="plist"></ul>
-  <a class="more" id="morep" href="papers.html"><span lang="ja">論文の一覧を見る</span><span lang="en">Full list of papers</span> <span id="papn"></span> →</a>
+  <a class="more" id="morep" href="papers.html"><span lang="ja">論文の一覧を見る</span><span lang="en">Full list of papers</span> →</a>
 </div></section>
 
 <style>
@@ -230,7 +230,6 @@ const yrRows=a=>{let y='',h='';for(const s of a){const yy=s.date.slice(0,4);if(y
 const drawSem=()=>{
   const u=up,p=past;
   $('up').innerHTML=u.length?u.map(row).join(''):`<tr><td colspan="3"><span lang="ja">予定されているセミナーはありません。</span><span lang="en">No upcoming seminars.</span></td></tr>`;
-  $('pastn').textContent=`(${p.length})`;
 };
 drawSem();
 $('series').innerHTML=S.series.filter(x=>x.id!=='planet').map(x=>`<div><b>${B(x,'name')}</b>${B(x,'desc')}${x.when_ja||x.when_en?`<br><span style="color:var(--mut)">${B(x,'when')}</span>`:''}</div>`).join('');
@@ -263,7 +262,6 @@ const paps=[...(S.papers||[])].sort((a,b)=>b.date.localeCompare(a.date));
 const shown=5;
 const drawPap=()=>{
   $('plist').innerHTML=paps.slice(0,shown).map(p=>`<li><span class="d">${esc(p.date)}</span><div><div class="t">${p.url?`<a href="${esc(p.url)}">${esc(p.title)}</a>`:esc(p.title)}</div><div class="a">${au(p)}</div><div class="j">${esc(p.journal||'')}</div></div></li>`).join('');
-  $('papn').textContent=`(${paps.length})`;
 };
 drawPap();
 $('llist').innerHTML=S.links.map(l=>`<li><a href="${esc(l.url)}">${B(l,'name')}</a></li>`).join('');
