@@ -10,7 +10,7 @@ GitHub Actions から週1回実行される想定（手元で python3 tools/upda
 ・tools/papers-exclude.txt に書いた arXiv ID は追加しません（同姓同名の別人の論文など）。
 ・papers.js の既存の内容は書き換えず、新しい論文を先頭に足すだけです。
 """
-import re, sys, time, unicodedata, urllib.error, urllib.parse, urllib.request
+import json, os, re, sys, time, unicodedata, urllib.error, urllib.parse, urllib.request
 import xml.etree.ElementTree as ET
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
@@ -30,6 +30,7 @@ ONLY_CATEGORIES = {         # この人は主分野がこれの論文だけを�
     "Yinhao Wu": {"astro-ph.EP", "astro-ph.SR"},
 }
 API = "https://export.arxiv.org/api/query"
+ADS_API = "https://api.adsabs.harvard.edu/v1/search/query"   # SciX も同じ API
 NS = {"a": "http://www.w3.org/2005/Atom", "arxiv": "http://arxiv.org/schemas/atom"}
 
 
@@ -117,6 +118,42 @@ def clean(s):
     return re.sub(r"\s+", " ", s).replace("`", "'").replace("${", "$ {").strip()
 
 
+def update_published(text):
+    """papers.js の中でまだ「雑誌: arXiv:…」の論文を ADS/SciX で調べ、出版済みなら雑誌名・巻・ページに書き換える"""
+    token = os.environ.get("ADS_API_TOKEN")
+    if not token:
+        print("ADS_API_TOKEN がないので、出版情報の更新は飛ばします")
+        return text
+    ids = re.findall(r"^雑誌:\s*arXiv:(\d{4}\.\d{4,5})\s*$", text, flags=re.M)
+    if not ids:
+        return text
+    pubs = {}
+    for i in range(0, len(ids), 40):
+        chunk = ids[i:i + 40]
+        q = "identifier:(" + " OR ".join(f'"arXiv:{x}"' for x in chunk) + ")"
+        url = ADS_API + "?" + urllib.parse.urlencode(
+            {"q": q, "fl": "identifier,bibstem,volume,page,property", "rows": 200})
+        req = urllib.request.Request(url, headers={"Authorization": f"Bearer {token}"})
+        try:
+            with urllib.request.urlopen(req, timeout=60) as r:
+                docs = json.load(r)["response"]["docs"]
+        except Exception as e:
+            print(f"::warning::ADS/SciX に問い合わせできませんでした: {e}")
+            return text
+        for d in docs:
+            if "REFEREED" not in d.get("property", []) or not d.get("volume"):
+                continue  # 査読付きで巻号が決まったものだけ
+            aid = next((x[6:] for x in d.get("identifier", []) if x.startswith("arXiv:")), None)
+            if aid in chunk:
+                page = (d.get("page") or [""])[0]
+                pubs[aid] = ", ".join(v for v in [d["bibstem"][0], d["volume"], page] if v)
+        time.sleep(1)
+    for aid, j in pubs.items():
+        text = re.sub(rf"^雑誌:\s*arXiv:{re.escape(aid)}\s*$", f"雑誌: {j}", text, flags=re.M)
+        print(f"published {aid} -> {j}")
+    return text
+
+
 def main():
     members = member_names()
     targets = [m for m in members if m not in SKIP_MEMBERS]
@@ -144,7 +181,6 @@ def main():
 
     if not found:
         print("no new papers")
-        return
     blocks = []
     for aid, p in sorted(found.items(), key=lambda x: x[1]["date"], reverse=True):
         d = p["date"]
@@ -154,7 +190,10 @@ def main():
         print(f"added {aid} ({', '.join(p['who'])}) {p['title']}")
     marker = "window.PAPERS_TEXT = `\n"
     assert marker in text, "papers.js の形式が想定と違います"
-    PAPERS.write_text(text.replace(marker, marker + "\n".join(blocks) + "\n", 1), encoding="utf-8")
+    new = text.replace(marker, marker + "\n".join(blocks) + "\n", 1) if blocks else text
+    new = update_published(new)
+    if new != text:
+        PAPERS.write_text(new, encoding="utf-8")
 
 
 if __name__ == "__main__":
