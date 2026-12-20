@@ -177,7 +177,7 @@ URL:
 写真: 
 
 区分: 教員
-名前: John Livingston
+名前: John H. Livingston
 Name: John H. Livingston
 職位: 特任助教
 Position: Project Assistant Professor
