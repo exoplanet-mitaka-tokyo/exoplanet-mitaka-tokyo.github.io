@@ -50,8 +50,8 @@ Name: Masahiro Ikoma
 職位: 教授／アストロバイオロジーセンター長
 Position: Professor / Director, Astrobiology Center
 所属: 科学研究部, ABC
-テーマ: 系外惑星・惑星形成：大気形成、惑星進化、種族合成モデル、Ariel計画
-Theme: Exoplanets & planet formation: formation of atmospheres, planet evoluiton, population synthesis model, Ariel mission
+テーマ: 系外惑星・惑星形成：惑星形成・進化理論、系外惑星大気、Ariel計画
+Theme: Exoplanets & planet formation: planet formation and evolution theory, exoplanet atmospheres, Ariel mission
 URL: https://researchmap.jp/m_ikoma
 写真: 
 
@@ -75,6 +75,28 @@ Position: Associate Professor (concurrent: NAOJ)
 テーマ: 系外惑星：地上高分散分光観測、大気観測、視線速度観測
 Theme: Exoplanets: ground-based high-resolution spectroscopy, atmospheric observations, radial velocity observations
 URL: https://researchmap.jp/7000017641
+写真: 
+
+区分: 教員
+名前: 小谷 隆行
+Name: Takayuki Kotani
+職位: 准教授（国立天文台併任）
+Position: Associate Professor (concurrent: NAOJ)
+所属: ABC
+テーマ: 系外惑星：装置開発、光赤外分光
+Theme: Exoplanets: instrument development, optical and infrared spectroscopy
+URL: 
+写真: 
+
+区分: 教員
+名前: 村上 尚史
+Name: Naoshi Murakami
+職位: 講師（国立天文台併任）
+Position: Lecturer (concurrent: NAOJ)
+所属: ABC
+テーマ: 系外惑星：装置開発、コロナグラフ、HWO計画
+Theme: Exoplanets: instrument development, coronagraphs, Habitable Worlds Observatory (HWO)
+URL: 
 写真: 
 
 区分: 教員
@@ -143,6 +165,28 @@ Theme: Exoplanets: planetary atmospheres, magma-ocean planets, atmospheric escap
 URL: https://www2.nao.ac.jp/~open-info/reslist/detail/ITO_Yuichi/ITO_Yuichi.htm
 写真: 
 
+区分: 教員
+名前: 葛原 昌幸
+Name: Masayuki Kuzuhara
+職位: 特任助教
+Position: Project Assistant Professor
+所属: ABC
+テーマ: 系外惑星：直接撮像観測、視線速度観測
+Theme: Exoplanets: direct imaging, radial velocity observations
+URL: 
+写真: 
+
+区分: 教員
+名前: John Livingston
+Name: John H. Livingston
+職位: 特任助教
+Position: Project Assistant Professor
+所属: ABC
+テーマ: 系外惑星：トランジット観測、TTV
+Theme: Exoplanets: transit observations, transit timing variations (TTVs)
+URL: 
+写真: 
+
 区分: ポスドク
 名前: Yinhao Wu
 Name: Yinhao Wu
@@ -174,6 +218,17 @@ Position: JSPS Research Fellow (concurrent: NAOJ)
 テーマ: 系外惑星：MuSCATを用いたトランジット観測、恒星黒点
 Theme: Exoplanets: multi-band transit photometry with MuSCAT, stellar spots
 URL: https://sites.google.com/view/mayuko-mori
+写真: 
+
+区分: ポスドク
+名前: 西川 淳
+Name: Jun Nishikawa
+職位: 特任研究員
+Position: Project Researcher
+所属: ABC
+テーマ: 系外惑星：装置開発、コロナグラフ
+Theme: Exoplanets: instrument development, coronagraphs
+URL: 
 写真: 
 
 区分: 学生

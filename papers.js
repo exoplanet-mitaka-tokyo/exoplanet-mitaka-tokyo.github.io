@@ -38,7 +38,7 @@ URL: https://arxiv.org/abs/2612.23618
 
 日付: 2026/12/12
 タイトル: Discovery of Two Brown-dwarf Companions around LSPM J1534+1800 and LSPM J2043+0445 from the Subaru/IRD Strategic Program Combined with Gaia Astrometry
-著者: Takuya Takarada, Qier An, Taichi Uyama, …, Teruyuki Hirano, Eiichiro Kokubo, et al.
+著者: Takuya Takarada, Qier An, Taichi Uyama, …, Teruyuki Hirano, Masayuki Kuzuhara, Takayuki Kotani, Jun Nishikawa, Eiichiro Kokubo, et al.
 雑誌: arXiv:2612.19800
 URL: https://arxiv.org/abs/2612.19800
 
@@ -53,6 +53,18 @@ URL: https://arxiv.org/abs/2612.16517
 著者: Tomohiro C. Yoshida, Hideko Nomura, Kiyoaki Doi, et al.
 雑誌: arXiv:2612.13800
 URL: https://arxiv.org/abs/2612.13800
+
+日付: 2026/12/8
+タイトル: The Hot Neptune Initiative (HONEI) V: Three Hot Neptune Systems with Imaged Stellar Companions
+著者: Jack Lubin, Shreyas Vissapragada, Samuel W. Yee, …, John H. Livingston, et al.
+雑誌: arXiv:2612.13831
+URL: https://arxiv.org/abs/2612.13831
+
+日付: 2026/11/25
+タイトル: SCExAO/CHARIS and Gaia Discovery of a Low-Mass/Candidate Substellar Companion Orbiting The Accelerating Star HIP 46065
+著者: Taylor L. Tobin, Ziying Gu, Masayuki Kuzuhara, …, Naoshi Murakami, et al.
+雑誌: arXiv:2611.35182
+URL: https://arxiv.org/abs/2611.35182
 
 日付: 2026/11/07
 タイトル: B-fields In STar-forming Region Observations (BISTRO): Population-Level Universality and Environmental Structuring of 450/850 μm Polarization Signatures
@@ -140,13 +152,13 @@ URL: https://arxiv.org/abs/2609.34523
 
 日付: 2026/09/28
 タイトル: Toddlers in Resonance I: low masses and eccentricities of the 17 Myr giant planets HIP 67522 bc from transit timing variations
-著者: Hannah R. James, Madyson G. Barber, Andrew W. Mann, …, Mayuko Mori, et al.
+著者: Hannah R. James, Madyson G. Barber, Andrew W. Mann, …, Mayuko Mori, John H. Livingston, et al.
 雑誌: arXiv:2609.35979
 URL: https://arxiv.org/abs/2609.35979
 
 日付: 2026/09/25
 タイトル: Near-infrared spectra of chemically peculiar stars and applications to kilonova spectra
-著者: Nanae Domoto, Masaomi Tanaka, Wako Aoki, …, Teruyuki Hirano, et al.
+著者: Nanae Domoto, Masaomi Tanaka, Wako Aoki, …, Teruyuki Hirano, Takayuki Kotani, Masayuki Kuzuhara, Jun Nishikawa, et al.
 雑誌: arXiv:2609.30835
 URL: https://arxiv.org/abs/2609.30835
 
@@ -155,6 +167,12 @@ URL: https://arxiv.org/abs/2609.30835
 著者: Yuhiko Aoyama, Jun Hashimoto, Gabriel-Dominique Marleau, …, Masahiro Ikoma, et al.
 雑誌: arXiv:2609.23778
 URL: https://arxiv.org/abs/2609.23778
+
+日付: 2026/9/16
+タイトル: The Nancy Grace Roman Space Telescope Coronagraph Community Participation Program
+著者: Dmitry Savransky, Vanessa P. Bailey, Schuyler G. Wolff, …, Masayuki Kuzuhara, John H. Livingston, Naoshi Murakami, Jun Nishikawa, et al.
+雑誌: arXiv:2609.18659
+URL: https://arxiv.org/abs/2609.18659
 
 日付: 2026/09/15
 タイトル: Multi-wavelength Constraints on Dust Dynamics and Size Evolution in Protoplanetary Disk Rings. II. Observational Implications
@@ -186,11 +204,23 @@ URL: https://arxiv.org/abs/2609.05366
 雑誌: arXiv:2609.01577
 URL: https://arxiv.org/abs/2609.01577
 
+日付: 2026/9/1
+タイトル: Mass constraints for the K2-223 system planets: An ultra-short-period sub-Earth, a short-period super-Earth, and a tentative long-period giant planet
+著者: Dawid Jankowski, Grzegorz Nowak, Gaia Lacedelli, …, John H. Livingston, et al.
+雑誌: arXiv:2609.01721
+URL: https://arxiv.org/abs/2609.01721
+
 日付: 2026/08/31
 タイトル: Empirical Constraints on the CO Snowline Transition in HD 163296: The Local CO Column and 13C18O Optical Depth
 著者: Chunhua Qi, Takahiro Ueda, David J. Wilner, et al.
 雑誌: arXiv:2608.30140
 URL: https://arxiv.org/abs/2608.30140
+
+日付: 2026/8/31
+タイトル: Conspicuous Gas, Cryptic Dust: Spectroscopy and Chromaticity of Complex Periodic Variables
+著者: Luke G. Bouma, Facundo Perez Paolino, Lynne A. Hillenbrand, …, John H. Livingston, et al.
+雑誌: arXiv:2609.00136
+URL: https://arxiv.org/abs/2609.00136
 
 日付: 2026/08/28
 タイトル: Cooling-regulated gas accretion onto gap-opening planets
@@ -206,15 +236,63 @@ URL: https://arxiv.org/abs/2608.21054
 
 日付: 2026/08/19
 タイトル: A Search for helium in the atmospheres of three sub-Neptunes and a super-Earth around M-dwarfs
-著者: Kiyoe Kawauchi, Norio Narita, Yuichi Ito, …, Teruyuki Hirano, Mayuko Mori, Masahiro Ikoma, Taiki Kagetani, et al.
+著者: Kiyoe Kawauchi, Norio Narita, Yuichi Ito, …, Teruyuki Hirano, Masayuki Kuzuhara, Mayuko Mori, Masahiro Ikoma, Taiki Kagetani, Jun Nishikawa, et al.
 雑誌: arXiv:2608.19030
 URL: https://arxiv.org/abs/2608.19030
+
+日付: 2026/8/18
+タイトル: The Roman Coronagraph Community Participation Program: calibration strategy for the Mueller matrix using on-sky sources
+著者: Toshiyuki Mizuki, Justin Hom, Bertrand Mennesson, …, Naoshi Murakami, John H. Livingston, et al.
+雑誌: arXiv:2608.17369
+URL: https://arxiv.org/abs/2608.17369
+
+日付: 2026/8/18
+タイトル: The Roman Coronagraph Community Participation Program: early calibration plan and pilot observation of a companion
+著者: Julien H. Girard, Eric Cady, Neil T. Zimmerman, …, Masayuki Kuzuhara, et al.
+雑誌: arXiv:2608.17348
+URL: https://arxiv.org/abs/2608.17348
+
+日付: 2026/8/18
+タイトル: Discovery of an Eccentric Hot Super-Jupiter Leaving the Transiting Geometry of the Early-A-type star TOI-1355
+著者: Noriharu Watanabe, Norio Narita, Akihiko Fukui, …, John H. Livingston, et al.
+雑誌: arXiv:2608.17387
+URL: https://arxiv.org/abs/2608.17387
+
+日付: 2026/8/17
+タイトル: The Roman Coronagraph Community Participation Program: Observation planning and data reduction for polarimetric mode
+著者: Ramya M Anche, Toshiyuki Mizuki, Justin Hom, …, John H. Livingston, Naoshi Murakami, et al.
+雑誌: arXiv:2608.17133
+URL: https://arxiv.org/abs/2608.17133
+
+日付: 2026/8/17
+タイトル: The Roman Coronagraph Community Participation Program: pre-launch reference star list and impact of reference star properties on post-processing performance
+著者: Justin Hom, Schuyler G. Wolff, Jessica Gersh-Range, …, Masayuki Kuzuhara, et al.
+雑誌: arXiv:2608.17057
+URL: https://arxiv.org/abs/2608.17057
+
+日付: 2026/8/17
+タイトル: The Roman Coronagraph Community Participation Program: trials and triumphs of designing an observing program for a technology demonstration instrument
+著者: Schuyler G. Wolff, Vanessa P. Bailey, Justin Hom, …, Masayuki Kuzuhara, et al.
+雑誌: arXiv:2608.17077
+URL: https://arxiv.org/abs/2608.17077
+
+日付: 2026/8/17
+タイトル: The Roman Coronagraph Community Participation Program: data reduction pipeline design and implementation
+著者: Jason J. Wang, Maxwell A. Millar-Blanchaer, Marie Ygouf, …, John H. Livingston, et al.
+雑誌: arXiv:2608.17048
+URL: https://arxiv.org/abs/2608.17048
 
 日付: 2026/08/10
 タイトル: A Sulfur-Rich Atmosphere for the Young Jupiter Analog AF Lep b Reveals Significant Solid Accretion
 著者: Jerry W. Xuan, William O. Balmer, Yayaati Chachan, …, Kazumasa Ohno, et al.
 雑誌: AJ 172 233 (2026)
 URL: https://arxiv.org/abs/2608.10068
+
+日付: 2026/8/6
+タイトル: The JWST Early Release Science Program for Direct Observations of Exoplanetary Systems VIII: patchy forsterite and enstatite clouds in the atmosphere of VHS 1256 b, retrieval lessons learned and outlook to the future
+著者: Niall Whiteford, Jacqueline K. Faherty, Ben Burningham, …, Masayuki Kuzuhara, et al.
+雑誌: arXiv:2608.06583
+URL: https://arxiv.org/abs/2608.06583
 
 日付: 2026/07/27
 タイトル: A Split-Flux Method for Dust-Gas Two-Fluid Simulations from Strong to Weak Coupling
@@ -276,6 +354,12 @@ URL: https://arxiv.org/abs/2607.03106
 雑誌: Planet. Space Sci., 278-279, 106304
 URL: https://doi.org/10.1016/j.pss.2026.106304
 
+日付: 2026/7/2
+タイトル: CHEOPS observations of V1298 Tau: updated planetary densities and implications on the early evolution of the young system
+著者: Hinna Shivkumar, Sérgio Gomes, Jean-Michel Désert, …, John H. Livingston, et al.
+雑誌: arXiv:2607.01559
+URL: https://arxiv.org/abs/2607.01559
+
 日付: 2026/06/26
 タイトル: Demographics of planet-forming disks with the SKAO
 著者: Antonio Garufi, Sebastián Pérez, John D. Ilee, …, Yinhao Wu, et al.
@@ -314,7 +398,7 @@ URL: https://arxiv.org/abs/2606.21770
 
 日付: 2026/06/17
 タイトル: Revealing α-Element's Past with Subaru/IRD: Oxygen Abundance of 35 Very Metal-Poor Stars from Near-IR OH lines
-著者: Bakuh Danang Setyo Budi, Wako Aoki, Nicholas Storm, …, Teruyuki Hirano, et al.
+著者: Bakuh Danang Setyo Budi, Wako Aoki, Nicholas Storm, …, Teruyuki Hirano, Masayuki Kuzuhara, Jun Nishikawa, Takayuki Kotani, et al.
 雑誌: arXiv:2606.18862
 URL: https://arxiv.org/abs/2606.18862
 
@@ -324,15 +408,21 @@ URL: https://arxiv.org/abs/2606.18862
 雑誌: arXiv:2606.19056
 URL: https://arxiv.org/abs/2606.19056
 
+日付: 2026/6/15
+タイトル: KRONOS II: Solar-like Umbra and Penumbra Properties on the Young Sun V1298~Tau
+著者: Matthew M. Murphy, Adina D. Feinstein, Meir E. Schochet, …, John H. Livingston, et al.
+雑誌: arXiv:2606.16782
+URL: https://arxiv.org/abs/2606.16782
+
 日付: 2026/06/11
 タイトル: Japan's Possible Contributions for Coronagraph of the Habitable Worlds Observatory (HWO)
-著者: Keigo Enya, Kenta Yoneta, Naoshi Murakami, …, Masahiro Ikoma, et al.
+著者: Keigo Enya, Kenta Yoneta, Naoshi Murakami, …, Jun Nishikawa, Takayuki Kotani, Masayuki Kuzuhara, Masahiro Ikoma, et al.
 雑誌: arXiv:2606.13440
 URL: https://arxiv.org/abs/2606.13440
 
 日付: 2026/06/05
 タイトル: The mass of TOI-1883 b: A low density super-Neptune in the ridge regime transiting an early-M dwarf
-著者: Izuru Fukuda, Norio Narita, Akihiko Fukui, …, Teruyuki Hirano, Masahiro Ikoma, Mayuko Mori, Taiki Kagetani, et al.
+著者: Izuru Fukuda, Norio Narita, Akihiko Fukui, …, Teruyuki Hirano, Masayuki Kuzuhara, Masahiro Ikoma, John H. Livingston, Jun Nishikawa, Mayuko Mori, Taiki Kagetani, Takayuki Kotani, et al.
 雑誌: arXiv:2606.06868
 URL: https://arxiv.org/abs/2606.06868
 
@@ -347,6 +437,18 @@ URL: https://arxiv.org/abs/2606.05237
 著者: Ella Chevalier, Ke Zhang, Miguel Vioque, …, Nicolas Kurtovic, et al.
 雑誌: arXiv:2606.05132
 URL: https://arxiv.org/abs/2606.05132
+
+日付: 2026/6/2
+タイトル: KRONOS I: The $1{-}2.8μ$m JWST Transmission Spectrum of the 23 Myr V1298 Tau c
+著者: Matthew M. Murphy, Matthew C. Nixon, Adina D. Feinstein, …, John H. Livingston, et al.
+雑誌: arXiv:2606.03740
+URL: https://arxiv.org/abs/2606.03740
+
+日付: 2026/5/31
+タイトル: Photochemical CS$_2$ Gas Detected on a 20-Myr-old Exoplanet
+著者: Fei Dai, Erik Petigura, John H. Livingston, et al.
+雑誌: arXiv:2606.00974
+URL: https://arxiv.org/abs/2606.00974
 
 日付: 2026/05/28
 タイトル: An archival summary: 15 years of ALMA observations on disks and planet formation
@@ -446,7 +548,7 @@ URL: https://arxiv.org/abs/2604.13168
 
 日付: 2026/04/04
 タイトル: Discovery of a Low-Mass Companion to the Accelerating Star HIP 53005 with Strongly Conflicting Mass Estimates
-著者: Taichi Uyama, Thayne Currie, Jerry W. Xuan, …, Teruyuki Hirano, et al.
+著者: Taichi Uyama, Thayne Currie, Jerry W. Xuan, …, Masayuki Kuzuhara, Teruyuki Hirano, Takayuki Kotani, et al.
 雑誌: arXiv:2604.03767
 URL: https://arxiv.org/abs/2604.03767
 
@@ -534,9 +636,15 @@ URL: https://arxiv.org/abs/2602.05247
 雑誌: arXiv:2602.05300
 URL: https://arxiv.org/abs/2602.05300
 
+日付: 2026/1/30
+タイトル: A Roman Coronagraph Spectroscopic Mode Demonstration
+著者: Thayne Currie, Brianna Lacy, Yiting Li, …, Masayuki Kuzuhara, Naoshi Murakami
+雑誌: arXiv:2602.00225
+URL: https://arxiv.org/abs/2602.00225
+
 日付: 2026/01/19
 タイトル: PyIRD: A Python-Based Data Reduction Pipeline for Subaru/IRD and REACH
-著者: Yui Kasagi, Hajime Kawahara, Ziying Gu, …, Teruyuki Hirano, et al.
+著者: Yui Kasagi, Hajime Kawahara, Ziying Gu, …, Teruyuki Hirano, Takayuki Kotani, Masayuki Kuzuhara, et al.
 雑誌: Journal of Open Source Software, 11(117), 9126 (2026)
 URL: https://arxiv.org/abs/2601.12669
 
@@ -545,6 +653,12 @@ URL: https://arxiv.org/abs/2601.12669
 著者: John H. Livingston, Erik A. Petigura, Trevor J. David, …, Mayuko Mori, et al.
 雑誌: Nature 649, 310-314 (2026)
 URL: https://arxiv.org/abs/2601.10598
+
+日付: 2026/1/15
+タイトル: TOI-3862 b: A dense super-Neptune deep in the hot Neptune desert
+著者: Ilaria Carleo, Amadeo Castro-González, Enric Pallé, …, John H. Livingston, et al.
+雑誌: arXiv:2601.10450
+URL: https://arxiv.org/abs/2601.10450
 
 日付: 2026/01/13
 タイトル: Unraveling Year-Long Radial Velocity Variations in Red Clump Region -- I: Comprehensive analysis of a K0 Giant star, 2 Draconis
