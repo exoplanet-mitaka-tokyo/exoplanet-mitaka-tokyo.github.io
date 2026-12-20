@@ -81,13 +81,13 @@ URL: https://arxiv.org/abs/2611.10129
 日付: 2026/10/23
 タイトル: The ALMA Survey of Gas Evolution of PROtoplanetary disks (AGE-PRO): Evolution of dust properties from multi-wavelength observations
 著者: Camila Pulgarés, Laura M. Pérez, Carolina Agurto-Gangas, …, Nicolas Kurtovic, et al.
-雑誌: arXiv:2610.32906
+雑誌: MNRAS, 554, stag2043
 URL: https://arxiv.org/abs/2610.32906
 
 日付: 2026/10/21
 タイトル: Quasi-Localization of Short-Wavelength Perturbations in Softened Laplace-Lagrange Chains
 著者: Konstantin Batygin, Eiichiro Kokubo
-雑誌: arXiv:2610.30515
+雑誌: ApJ, 1012, 180
 URL: https://arxiv.org/abs/2610.30515
 
 日付: 2026/10/21
@@ -111,7 +111,7 @@ URL: https://arxiv.org/abs/2610.28795
 日付: 2026/10/15
 タイトル: Orbital Stability of Apsidally Aligned Planetary Systems
 著者: Gabriel Teixeira Guimarães, Eiichiro Kokubo
-雑誌: arXiv:2610.21117
+雑誌: ApJ, 1013, 48
 URL: https://arxiv.org/abs/2610.21117
 
 日付: 2026/10/15
@@ -129,13 +129,13 @@ URL: https://arxiv.org/abs/2610.22048
 日付: 2026/10/14
 タイトル: Emission spectroscopy of KELT-2A b with Gemini-North/IGRINS-2: hints of a stellar C/O ratio and sub-stellar metallicity
 著者: Yuya Hayashi, Stevanus K. Nugroho, Shota Notsu, …, Kazumasa Ohno, Hideko Nomura, Taiki Kagetani, et al.
-雑誌: arXiv:2610.19377
+雑誌: AJ, 172, 305
 URL: https://arxiv.org/abs/2610.19377
 
 日付: 2026/10/13
 タイトル: On the Orbital Evolution of Giant Planet Pair Embedded in a Gaseous Disk. III. simultaneous gas accretion and the final mass ratio
 著者: Bixuan Zhao, Hui Zhang, Yinhao Wu, et al.
-雑誌: arXiv:2610.18368
+雑誌: ApJ, 1012, 51
 URL: https://arxiv.org/abs/2610.18368
 
 日付: 2026/09/29
@@ -147,7 +147,7 @@ URL: https://arxiv.org/abs/2609.38468
 日付: 2026/09/28
 タイトル: Resolved Structure and Orbital Motion of a Localized 1 au-scale Dust Accumulation in the Protoplanetary Disk around TW Hya
 著者: Takashi Tsukagoshi, Takayuki Muto, Hideko Nomura, et al.
-雑誌: arXiv:2609.34523
+雑誌: PASJ, 78, 2466
 URL: https://arxiv.org/abs/2609.34523
 
 日付: 2026/09/28
@@ -159,13 +159,13 @@ URL: https://arxiv.org/abs/2609.35979
 日付: 2026/09/25
 タイトル: Near-infrared spectra of chemically peculiar stars and applications to kilonova spectra
 著者: Nanae Domoto, Masaomi Tanaka, Wako Aoki, …, Teruyuki Hirano, Takayuki Kotani, Masayuki Kuzuhara, Jun Nishikawa, et al.
-雑誌: arXiv:2609.30835
+雑誌: MNRAS, 552, stag1838
 URL: https://arxiv.org/abs/2609.30835
 
 日付: 2026/09/20
 タイトル: Hydrogen Line Emission in Accreting Low-Mass Objects I: Spectral Analysis of Shock-Origin Narrow Component
 著者: Yuhiko Aoyama, Jun Hashimoto, Gabriel-Dominique Marleau, …, Masahiro Ikoma, et al.
-雑誌: arXiv:2609.23778
+雑誌: AJ, 172, 282
 URL: https://arxiv.org/abs/2609.23778
 
 日付: 2026/9/16
@@ -177,7 +177,7 @@ URL: https://arxiv.org/abs/2609.18659
 日付: 2026/09/15
 タイトル: Multi-wavelength Constraints on Dust Dynamics and Size Evolution in Protoplanetary Disk Rings. II. Observational Implications
 著者: Linhan Yang, Ya-Ping Li, Ruobing Dong, …, Yinhao Wu, et al.
-雑誌: arXiv:2609.16556
+雑誌: ApJ, 1010, 105
 URL: https://arxiv.org/abs/2609.16556
 
 日付: 2026/09/10
@@ -195,7 +195,7 @@ URL: https://arxiv.org/abs/2609.09329
 日付: 2026/09/04
 タイトル: Dust Substructures and Line Perturbations driven by a Forming Planet in J16120
 著者: Anibal Sierra, Andrés F. Izquierdo, Paola Pinilla, …, Nicolas Kurtovic, et al.
-雑誌: arXiv:2609.05366
+雑誌: MNRAS, 552, stag1700
 URL: https://arxiv.org/abs/2609.05366
 
 日付: 2026/09/01
@@ -207,25 +207,25 @@ URL: https://arxiv.org/abs/2609.01577
 日付: 2026/9/1
 タイトル: Mass constraints for the K2-223 system planets: An ultra-short-period sub-Earth, a short-period super-Earth, and a tentative long-period giant planet
 著者: Dawid Jankowski, Grzegorz Nowak, Gaia Lacedelli, …, John H. Livingston, et al.
-雑誌: arXiv:2609.01721
+雑誌: A&A, 715, A398
 URL: https://arxiv.org/abs/2609.01721
 
 日付: 2026/08/31
 タイトル: Empirical Constraints on the CO Snowline Transition in HD 163296: The Local CO Column and 13C18O Optical Depth
 著者: Chunhua Qi, Takahiro Ueda, David J. Wilner, et al.
-雑誌: arXiv:2608.30140
+雑誌: ApJ, 1010, 12
 URL: https://arxiv.org/abs/2608.30140
 
 日付: 2026/8/31
 タイトル: Conspicuous Gas, Cryptic Dust: Spectroscopy and Chromaticity of Complex Periodic Variables
 著者: Luke G. Bouma, Facundo Perez Paolino, Lynne A. Hillenbrand, …, John H. Livingston, et al.
-雑誌: arXiv:2609.00136
+雑誌: ApJ, 1013, 30
 URL: https://arxiv.org/abs/2609.00136
 
 日付: 2026/08/28
 タイトル: Cooling-regulated gas accretion onto gap-opening planets
 著者: Ayumu Kuwahara, Michiel Lambrechts, Minghao Zhang, …, Hideko Nomura, et al.
-雑誌: arXiv:2608.28019
+雑誌: A&A, 714, A300
 URL: https://arxiv.org/abs/2608.28019
 
 日付: 2026/08/21
@@ -237,7 +237,7 @@ URL: https://arxiv.org/abs/2608.21054
 日付: 2026/08/19
 タイトル: A Search for helium in the atmospheres of three sub-Neptunes and a super-Earth around M-dwarfs
 著者: Kiyoe Kawauchi, Norio Narita, Yuichi Ito, …, Teruyuki Hirano, Masayuki Kuzuhara, Mayuko Mori, Masahiro Ikoma, Taiki Kagetani, Jun Nishikawa, et al.
-雑誌: arXiv:2608.19030
+雑誌: PASJ, 78, 1815
 URL: https://arxiv.org/abs/2608.19030
 
 日付: 2026/8/18
@@ -255,7 +255,7 @@ URL: https://arxiv.org/abs/2608.17348
 日付: 2026/8/18
 タイトル: Discovery of an Eccentric Hot Super-Jupiter Leaving the Transiting Geometry of the Early-A-type star TOI-1355
 著者: Noriharu Watanabe, Norio Narita, Akihiko Fukui, …, John H. Livingston, et al.
-雑誌: arXiv:2608.17387
+雑誌: PASJ, 78, 1992
 URL: https://arxiv.org/abs/2608.17387
 
 日付: 2026/8/17
@@ -291,13 +291,13 @@ URL: https://arxiv.org/abs/2608.10068
 日付: 2026/8/6
 タイトル: The JWST Early Release Science Program for Direct Observations of Exoplanetary Systems VIII: patchy forsterite and enstatite clouds in the atmosphere of VHS 1256 b, retrieval lessons learned and outlook to the future
 著者: Niall Whiteford, Jacqueline K. Faherty, Ben Burningham, …, Masayuki Kuzuhara, et al.
-雑誌: arXiv:2608.06583
+雑誌: ApJL, 1012, L30
 URL: https://arxiv.org/abs/2608.06583
 
 日付: 2026/07/27
 タイトル: A Split-Flux Method for Dust-Gas Two-Fluid Simulations from Strong to Weak Coupling
 著者: Kazunari Iwasaki
-雑誌: arXiv:2607.24418
+雑誌: ApJ, 1011, 89
 URL: https://arxiv.org/abs/2607.24418
 
 日付: 2026/07/24
@@ -309,7 +309,7 @@ URL: https://arxiv.org/abs/2607.22169
 日付: 2026/7/22
 タイトル: One cluster, two clusters, no cluster? -- The curious case of HSC 2686 and Lynga 3
 著者: Andreas Ritter, Quentin A. Parker, Xizhe Xie, Xingyi Guo
-雑誌: arXiv:2607.19735
+雑誌: AJ, 172, 176
 URL: https://arxiv.org/abs/2607.19735
 
 日付: 2026/07/14
@@ -339,7 +339,7 @@ URL: https://arxiv.org/abs/2607.07571
 日付: 2026/07/04
 タイトル: Interpreting ALMA Multiwavelength Continuum Observations of PDS 70 c: An Optically Thick Dust Ring in the Circumplanetary Disk
 著者: Yuhito Shibaike, Satoshi Okuzumi, Takahiro Ueda, et al.
-雑誌: arXiv:2607.03866
+雑誌: ApJL, 1006, L26
 URL: https://arxiv.org/abs/2607.03866
 
 日付: 2026/07/03
@@ -357,7 +357,7 @@ URL: https://doi.org/10.1016/j.pss.2026.106304
 日付: 2026/7/2
 タイトル: CHEOPS observations of V1298 Tau: updated planetary densities and implications on the early evolution of the young system
 著者: Hinna Shivkumar, Sérgio Gomes, Jean-Michel Désert, …, John H. Livingston, et al.
-雑誌: arXiv:2607.01559
+雑誌: MNRAS, 551, stag1277
 URL: https://arxiv.org/abs/2607.01559
 
 日付: 2026/06/26
@@ -387,25 +387,25 @@ URL: https://arxiv.org/abs/2606.24757
 日付: 2026/06/22
 タイトル: MINDS: Complementary inclinations in the binary system HK Tau reveal gas- and ice-phase chemistry
 著者: Alice Somigliana, Giulia Perotti, Nicolas Kurtovic, et al.
-雑誌: arXiv:2606.23794
+雑誌: A&A, 711, A276
 URL: https://arxiv.org/abs/2606.23794
 
 日付: 2026/06/19
 タイトル: Radiatively Controlled Thermal Stability of High-Altitude Clouds in Exoplanetary Atmospheres
 著者: Taro M. Shefferson-Nagata, Kazumasa Ohno
-雑誌: arXiv:2606.21770
+雑誌: ApJ, 1005, 210
 URL: https://arxiv.org/abs/2606.21770
 
 日付: 2026/06/17
 タイトル: Revealing α-Element's Past with Subaru/IRD: Oxygen Abundance of 35 Very Metal-Poor Stars from Near-IR OH lines
 著者: Bakuh Danang Setyo Budi, Wako Aoki, Nicholas Storm, …, Teruyuki Hirano, Masayuki Kuzuhara, Jun Nishikawa, Takayuki Kotani, et al.
-雑誌: arXiv:2606.18862
+雑誌: ApJ, 1008, 75
 URL: https://arxiv.org/abs/2606.18862
 
 日付: 2026/06/17
 タイトル: Three dimensional temporal evolution of photochemical haze in exoplanet atmospheres I. Description and test application to HD 189733b
 著者: Elspeth K. H. Lee, Maria E. Steinrueck, Kazumasa Ohno, et al.
-雑誌: arXiv:2606.19056
+雑誌: A&A, 712, A58
 URL: https://arxiv.org/abs/2606.19056
 
 日付: 2026/6/15
@@ -423,7 +423,7 @@ URL: https://arxiv.org/abs/2606.13440
 日付: 2026/06/05
 タイトル: The mass of TOI-1883 b: A low density super-Neptune in the ridge regime transiting an early-M dwarf
 著者: Izuru Fukuda, Norio Narita, Akihiko Fukui, …, Teruyuki Hirano, Masayuki Kuzuhara, Masahiro Ikoma, John H. Livingston, Jun Nishikawa, Mayuko Mori, Taiki Kagetani, Takayuki Kotani, et al.
-雑誌: arXiv:2606.06868
+雑誌: PASJ, 78, 1602
 URL: https://arxiv.org/abs/2606.06868
 
 日付: 2026/06/03
@@ -435,13 +435,13 @@ URL: https://arxiv.org/abs/2606.05237
 日付: 2026/06/03
 タイトル: The ALMA Survey of Gas Evolution of PROtoplanetary Disks (AGE-PRO): Formaldehyde (H2CO) emission and its links to disk properties
 著者: Ella Chevalier, Ke Zhang, Miguel Vioque, …, Nicolas Kurtovic, et al.
-雑誌: arXiv:2606.05132
+雑誌: ApJ, 1005, 199
 URL: https://arxiv.org/abs/2606.05132
 
 日付: 2026/6/2
 タイトル: KRONOS I: The $1{-}2.8μ$m JWST Transmission Spectrum of the 23 Myr V1298 Tau c
 著者: Matthew M. Murphy, Matthew C. Nixon, Adina D. Feinstein, …, John H. Livingston, et al.
-雑誌: arXiv:2606.03740
+雑誌: AJ, 172, 66
 URL: https://arxiv.org/abs/2606.03740
 
 日付: 2026/5/31
@@ -471,13 +471,13 @@ URL: https://arxiv.org/abs/2605.20835
 日付: 2026/05/18
 タイトル: A fast tree algorithm for multi-component coagulation equation
 著者: Taichi K. Watanabe, Akimasa Kataoka
-雑誌: arXiv:2605.18353
+雑誌: A&A, 711, A163
 URL: https://arxiv.org/abs/2605.18353
 
 日付: 2026/05/14
 タイトル: Millimeter dust continuum and polarization in protoplanetary disks with scattering: A slab model
 著者: Naoya Kitade, Akimasa Kataoka
-雑誌: arXiv:2605.15014
+雑誌: A&A, 710, A404
 URL: https://arxiv.org/abs/2605.15014
 
 日付: 2026/05/11
@@ -489,13 +489,13 @@ URL: https://arxiv.org/abs/2605.10757
 日付: 2026/05/09
 タイトル: Coupling magma-ocean and atmospheres in spectral retrievals of sub-Neptunes
 著者: Yuichi Ito, Quentin Changeat
-雑誌: arXiv:2605.08752
+雑誌: ApJ, 1006, 37
 URL: https://arxiv.org/abs/2605.08752
 
 日付: 2026/05/08
 タイトル: Systematic Comparison between Constrained Transport and Mixed Divergence Cleaning Methods for Astrophysical Magnetohydrodynamic Simulations
 著者: Kengo Tomida, Kenji Eric Sadanari, Shinsuke Takasao, …, Kazunari Iwasaki
-雑誌: arXiv:2605.07928
+雑誌: ApJS, 285, 64
 URL: https://arxiv.org/abs/2605.07928
 
 日付: 2026/05/06
@@ -507,7 +507,7 @@ URL: https://arxiv.org/abs/2605.05068
 日付: 2026/04/30
 タイトル: Thermal instability and rocky planetesimal formation in the inner regions of protoplanetary disks
 著者: Ryo Kato, Takahiro Ueda, Satoshi Okuzumi
-雑誌: arXiv:2604.27581
+雑誌: PASJ, 78, 1914
 URL: https://arxiv.org/abs/2604.27581
 
 日付: 2026/04/29
@@ -549,7 +549,7 @@ URL: https://arxiv.org/abs/2604.13168
 日付: 2026/04/04
 タイトル: Discovery of a Low-Mass Companion to the Accelerating Star HIP 53005 with Strongly Conflicting Mass Estimates
 著者: Taichi Uyama, Thayne Currie, Jerry W. Xuan, …, Masayuki Kuzuhara, Teruyuki Hirano, Takayuki Kotani, et al.
-雑誌: arXiv:2604.03767
+雑誌: AJ, 171, 332
 URL: https://arxiv.org/abs/2604.03767
 
 日付: 2026/03/26
@@ -561,25 +561,25 @@ URL: https://arxiv.org/abs/2603.25541
 日付: 2026/03/23
 タイトル: Planet-Planet Scattering Explains the Mass-Eccentricity Relation of Warm Jupiters
 著者: Jiayin Dong, Eve J. Lee, Eiichiro Kokubo, et al.
-雑誌: arXiv:2603.22426
+雑誌: ApJL, 1007, L29
 URL: https://arxiv.org/abs/2603.22426
 
 日付: 2026/03/13
 タイトル: Hub Formation and Filament-Filament Collision: An Analytical Model
 著者: Kohji Tomisaka, Raiga Kashiwagi, Kazunari Iwasaki
-雑誌: arXiv:2603.12876
+雑誌: PASJ, 78, 1010
 URL: https://arxiv.org/abs/2603.12876
 
 日付: 2026/03/07
 タイトル: Multi-wavelength ALMA Imaging of HD 34282: Dust-trapping Signatures of a Vortex Candidate
 著者: Xiaoyi Ma, Fangyuan Yu, Ruobing Dong, …, Akimasa Kataoka, Takahiro Ueda, et al.
-雑誌: arXiv:2603.06992
+雑誌: ApJ, 1001, 124
 URL: https://arxiv.org/abs/2603.06992
 
 日付: 2026/03/03
 タイトル: Dynamics of planetary rings under thermal forces
 著者: Wen-Han Zhou, Eiichiro Kokubo, Harrison Agrusa, et al.
-雑誌: arXiv:2603.02585
+雑誌: ApJL, 999, L36
 URL: https://arxiv.org/abs/2603.02585
 
 日付: 2026/03/03
@@ -591,7 +591,7 @@ URL: https://arxiv.org/abs/2603.03422
 日付: 2026/03/02
 タイトル: The ALMA Survey of Gas Evolution of PROtoplanetary Disks (AGE-PRO): Constraints on disk turbulence, fragmentation velocity, and inner pebble fluxes
 著者: Lilian Luo, Paola Pinilla, Camila Pulgarés, …, Nicolas Kurtovic, et al.
-雑誌: arXiv:2603.02065
+雑誌: MNRAS, 548, stag423
 URL: https://arxiv.org/abs/2603.02065
 
 日付: 2026/02/22
@@ -603,19 +603,19 @@ URL: https://arxiv.org/abs/2602.18984
 日付: 2026/02/13
 タイトル: A Protoplanet Candidate in the PDS 66 Disk Indicated by Silicon Sulfide Isotopologues
 著者: Tomohiro C. Yoshida, Felipe Alarcón, Jaehan Bae, …, Hideko Nomura, et al.
-雑誌: arXiv:2602.12522
+雑誌: ApJL, 999, L22
 URL: https://arxiv.org/abs/2602.12522
 
 日付: 2026/02/13
 タイトル: H2 Ortho-Para Spin Conversion on Inhomogeneous Grain Surfaces. II. impact of the rotational energy difference between adsorbed ortho-H2 and para-H2 and implication to deuterium fractionation chemistry
 著者: Kenji Furuya, Toshiki Sugimoto, Kazunari Iwasaki, et al.
-雑誌: arXiv:2602.13122
+雑誌: ApJ, 1001, 62
 URL: https://arxiv.org/abs/2602.13122
 
 日付: 2026/02/11
 タイトル: Gas-depleted planet formation occurred in the four-planet system around the red dwarf LHS 1903
 著者: Thomas G. Wilson, Anna M. Simpson, Andrew Collier Cameron, …, Masahiro Ikoma, et al.
-雑誌: arXiv:2602.11271
+雑誌: Sci, 392, eadl2348
 URL: https://arxiv.org/abs/2602.11271
 
 日付: 2026/02/10
@@ -633,7 +633,7 @@ URL: https://arxiv.org/abs/2602.05247
 日付: 2026/02/05
 タイトル: Sulfur Enrichment in Close-in Exoplanet Atmospheres Induced by Pebble Drift across the Salt Line
 著者: Kanon Nakazawa, Kazumasa Ohno
-雑誌: arXiv:2602.05300
+雑誌: ApJ, 999, 130
 URL: https://arxiv.org/abs/2602.05300
 
 日付: 2026/1/30
@@ -657,24 +657,24 @@ URL: https://arxiv.org/abs/2601.10598
 日付: 2026/1/15
 タイトル: TOI-3862 b: A dense super-Neptune deep in the hot Neptune desert
 著者: Ilaria Carleo, Amadeo Castro-González, Enric Pallé, …, John H. Livingston, et al.
-雑誌: arXiv:2601.10450
+雑誌: A&A, 707, A4
 URL: https://arxiv.org/abs/2601.10450
 
 日付: 2026/01/13
 タイトル: Unraveling Year-Long Radial Velocity Variations in Red Clump Region -- I: Comprehensive analysis of a K0 Giant star, 2 Draconis
 著者: Udomlerd Srisuchinwong, Jianzhao Zhou, Huan-Yu Teng, …, Eiichiro Kokubo, et al.
-雑誌: arXiv:2601.08164
+雑誌: PASJ, 78, 628
 URL: https://arxiv.org/abs/2601.08164
 
 日付: 2026/01/13
 タイトル: Anatomy of Empirical Transit Spectra of Mars based on TGO/NOMAD
 著者: Shohei Aoki, Yuka Fujii, Hideo Sagawa, et al.
-雑誌: arXiv:2601.08397
+雑誌: AJ, 171, 166
 URL: https://arxiv.org/abs/2601.08397
 
 日付: 2026/01/06
 タイトル: Time-dependent chemical evolution during cloud formation: H2-regulated chemistry in diffuse molecular cloud
 著者: Yuto Komichi, Yuri Aikawa, Kazunari Iwasaki, et al.
-雑誌: arXiv:2601.03441
+雑誌: MNRAS, 546, stag027
 URL: https://arxiv.org/abs/2601.03441
 `;
