@@ -23,7 +23,10 @@ series: [
     when_ja:"木曜 12:00〜", when_en:"Thursdays 12:00–" },
   { id:"zemi", keys:["zemi","系外惑星ゼミ","ゼミ","Exoplanet Zemi","Exoplanet seminar"], name_ja:"系外惑星ゼミ", name_en:"Exoplanet seminar",
     desc_ja:"系外惑星にフォーカスした議論", desc_en:"Discussions focused on exoplanets",
-    when_ja:"月曜 10:00〜", when_en:"Mondays 10:00–" }
+    when_ja:"月曜 10:00〜", when_en:"Mondays 10:00–" },
+  { id:"ir", keys:["ir","赤外ゼミ","Infrared seminar"], name_ja:"赤外ゼミ", name_en:"Infrared seminar",
+    desc_ja:"", desc_en:"",
+    when_ja:"", when_en:"" }
 ],
 
 /* ---------------- メンバー / Members ----------------
