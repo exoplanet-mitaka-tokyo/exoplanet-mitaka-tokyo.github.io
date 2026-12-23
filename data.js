@@ -35,12 +35,13 @@ groups: [
   { id:"student", name_ja:"大学院生",     name_en:"Graduate Students", keys:["学生","大学院生","student"] }
 ],
 affiliations: [
-  { id:"naoj", name_ja:"国立天文台科学研究部", name_en:"NAOJ Division of Science", keys:["科学研究部","NAOJ","国立天文台"] },
-  { id:"abc",  name_ja:"アストロバイオロジーセンター", name_en:"Astrobiology Center", keys:["ABC","アストロバイオロジーセンター","Astrobiology Center"] }
+  { id:"abc",  name_ja:"アストロバイオロジーセンター", name_en:"Astrobiology Center", keys:["ABC","アストロバイオロジーセンター","Astrobiology Center"] },
+  { id:"naoj", name_ja:"国立天文台科学研究部", name_en:"NAOJ Division of Science", keys:["科学研究部","NAOJ","国立天文台"] }
 ],
 
 /* ---------------- リンク・連絡先 / Links & contact ---------------- */
 links: [
+  { name_ja:"惑星形成研究 in 三鷹", name_en:"Planet Formation Research in Mitaka", url:"https://planet-formation-mitaka.github.io/" },
   { name_ja:"国立天文台 科学研究部", name_en:"NAOJ Division of Science", url:"https://sci.nao.ac.jp/main/" },
   { name_ja:"アストロバイオロジーセンター", name_en:"Astrobiology Center", url:"https://www.abc-nins.jp/" },
   { name_ja:"国立天文台 天文シミュレーションプロジェクト", name_en:"NAOJ Center for Computational Astrophysics", url:"https://www.cfca.nao.ac.jp/" },
