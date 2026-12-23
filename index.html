@@ -49,6 +49,7 @@ nav a:hover{color:var(--acc)}
   <a class="brand" href="#top"><span lang="ja">系外惑星研究 in 三鷹</span><span lang="en">Exoplanet Research in Mitaka</span></a>
   <nav>
     <a href="#seminars"><span lang="ja">セミナー</span><span lang="en">Seminars</span></a>
+    <a href="#visitors"><span lang="ja">ビジター</span><span lang="en">Visitors</span></a>
     <a href="#members"><span lang="ja">研究者</span><span lang="en">People</span></a>
     <a href="#research"><span lang="ja">研究</span><span lang="en">Research</span></a>
     <a href="#links"><span lang="ja">リンク・アクセス</span><span lang="en">Links &amp; Access</span></a>
@@ -103,6 +104,7 @@ nav a:hover{color:var(--acc)}
 .series div{border-left:3px solid var(--acc);padding:2px 0 2px 12px;font-size:14px}
 .series b{display:block;font-size:16px;margin-bottom:2px}
 .yr td{font-weight:600;padding-top:22px;border-bottom:1px solid var(--ink)}
+.jt{font:400 16px/1.4 Inter,"Noto Sans JP",system-ui,sans-serif;color:var(--mut);display:inline-block}
 .host{font-size:13px;color:var(--mut)}.wd{font-size:12px;color:var(--red);border:1px solid;border-radius:4px;padding:0 6px;margin-left:6px}
 .ask{margin-top:22px;font-size:15px}
 
@@ -119,6 +121,16 @@ nav a:hover{color:var(--acc)}
   <a class="more" href="seminars.html"><span lang="ja">過去のセミナーを見る</span><span lang="en">Past seminars</span> →</a>
   <h3 class="semh"><span lang="ja">その他の定期的な活動</span><span lang="en">Other regular activities</span></h3>
   <div class="series" id="series"></div>
+</div></section>
+
+<section id="visitors"><div class="w">
+  <h2><svg class="hm" viewBox="0 0 24 24" aria-hidden="true"><path d="M16.961 13.733A7.5 7.5 0 1 1 10.267 7.039A5.300 5.300 0 0 0 16.961 13.733Z"/><circle cx="15.3" cy="8.7" r="3.2" fill="none" stroke="currentColor" stroke-width="1.6"/></svg><span lang="ja">ビジター<small class="jt">（惑星形成グループと共通）</small></span><span lang="en">Visitors <small class="jt">(shared with the planet formation group)</small></span></h2>
+  <table class="sem"><thead><tr>
+    <th><span lang="ja">滞在期間</span><span lang="en">Dates</span></th>
+    <th><span lang="ja">氏名</span><span lang="en">Name</span></th>
+    <th><span lang="ja">受入担当</span><span lang="en">Host</span></th>
+  </tr></thead><tbody id="vis"></tbody></table>
+  <details id="vpast" hidden style="margin-top:16px"><summary style="cursor:pointer;color:var(--acc)"><span lang="ja">過去のビジター</span><span lang="en">Past visitors</span></summary><table class="sem"><tbody id="visp"></tbody></table></details>
 </div></section>
 
 <style>
@@ -168,6 +180,8 @@ footer{padding:0 0 28px;color:var(--mut);font-size:13px}footer .w{border-top:1px
 <script src="former-members.js"></script>
 <script src="papers.js"></script>
 <script src="seminars.js"></script>
+<script src="seminars-sheet.js"></script>
+<script src="visitors.js"></script>
 <script>
 {
 const S=window.SITE||{members:[],seminars:[],series:[],topics:[],groups:[],papers:[],links:[],contact:{}};
@@ -204,6 +218,7 @@ S.affiliations=S.affiliations||[];
     const m=String(s.date||'').match(/(\d{4})\D+(\d{1,2})\D+(\d{1,2})/);if(!m)return null;
     s.date=`${m[1]}-${m[2].padStart(2,'0')}-${m[3].padStart(2,'0')}`;
     const x=pick(S.series,s.series);s.series=x?x.id:s.series;return s}).filter(Boolean);
+  S.seminars.push(...(window.SEMINARS||[]).map(s=>({...s,series:'planet'})));   /* 2027年以降は共有スプレッドシートから（seminars-sheet.js） */
 }
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const B=(o,k)=>`<span lang="ja">${esc(o[k+'_ja']||o[k+'_en'])}</span><span lang="en">${esc(o[k+'_en']||o[k+'_ja'])}</span>`;
@@ -235,6 +250,17 @@ const drawSem=()=>{
 };
 drawSem();
 $('series').innerHTML=S.series.filter(x=>x.id!=='planet').map(x=>`<div><b>${B(x,'name')}</b>${B(x,'desc')}${x.when_ja||x.when_en?`<br><span style="color:var(--mut)">${B(x,'when')}</span>`:''}</div>`).join('');
+
+/* visitors */
+{
+const vs=[...(window.VISITORS||[])].sort((a,b)=>a.arrival.localeCompare(b.arrival));
+const end=v=>pd(v.departure||v.arrival);
+const vrow=v=>`<tr><td class="d">${fmt(v.arrival)}${v.departure&&v.departure!==v.arrival?` –<br>${fmt(v.departure)}`:''}</td>
+<td><div class="ti">${/^https?:/.test(v.url||'')?`<a href="${esc(v.url)}">${esc(v.name)}</a>`:esc(v.name)}${pd(v.arrival)<=today&&end(v)>=today?` <span class="kind"><span lang="ja">滞在中</span><span lang="en">Here now</span></span>`:''}</div><div style="color:var(--mut)">${esc(v.affiliation||'')}</div>${v.note?`<div class="host">${esc(v.note)}</div>`:''}</td><td>${esc(v.host||'')}</td></tr>`;
+const now=vs.filter(v=>end(v)>=today),old=vs.filter(v=>end(v)<today).reverse();
+$('vis').innerHTML=now.length?now.map(vrow).join(''):`<tr><td colspan="3"><span lang="ja">現在予定されているビジターはいません。</span><span lang="en">No visitors currently scheduled.</span></td></tr>`;
+$('visp').innerHTML=old.map(vrow).join('');$('vpast').hidden=!old.length;
+}
 
 /* members */
 const tp=Object.fromEntries(S.affiliations.map(t=>[t.id,t]));

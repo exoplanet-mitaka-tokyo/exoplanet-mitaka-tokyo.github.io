@@ -1,0 +1,33 @@
+# Google スプレッドシート（公開CSV）から seminars-sheet.js と visitors.js を作り直す
+name: Update seminars and visitors
+
+on:
+  schedule:
+    - cron: "17 */6 * * *"   # 6時間ごと
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+      - name: Read the spreadsheet
+        env:
+          SEMINARS_CSV_URL: "https://docs.google.com/spreadsheets/d/e/2PACX-1vQNRqC6ZCLxSBECa7IUhcnWSf9U6C5FQtJZooCbdW0cSCErNcrfK2G8uqDQ2ZMVjALzwN8rArHPYvp0/pub?gid=386122390&single=true&output=csv"   # public タブだけ（公開情報のみ）
+          VISITORS_CSV_URL: "https://docs.google.com/spreadsheets/d/e/2PACX-1vQNRqC6ZCLxSBECa7IUhcnWSf9U6C5FQtJZooCbdW0cSCErNcrfK2G8uqDQ2ZMVjALzwN8rArHPYvp0/pub?gid=2129153049&single=true&output=csv"   # visitors タブ（全体が公開される）
+        run: python3 tools/update_sheet.py "$SEMINARS_CSV_URL" "$VISITORS_CSV_URL"
+      - name: Commit if changed
+        run: |
+          if git diff --quiet seminars-sheet.js visitors.js; then exit 0; fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add seminars-sheet.js visitors.js
+          git commit -m "Update seminars and visitors from the spreadsheet"
+          git pull --rebase
+          git push

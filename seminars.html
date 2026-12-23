@@ -106,6 +106,7 @@ footer{padding:0 0 28px;color:var(--mut);font-size:13px}footer .w{border-top:1px
 
 <script src="data.js"></script>
 <script src="seminars.js"></script>
+<script src="seminars-sheet.js"></script>
 <script>
 {
 const S=window.SITE||{};S.series=S.series||[];
@@ -123,6 +124,7 @@ const sems=String(window.SEMINARS_TEXT||'').split(/\n\s*\n/).map(b=>{const s={};
   const m=String(s.date||'').match(/(\d{4})\D+(\d{1,2})\D+(\d{1,2})/);if(!m)return null;
   s.date=`${m[1]}-${m[2].padStart(2,'0')}-${m[3].padStart(2,'0')}`;
   const x=pick(S.series,s.series);s.series=x?x.id:s.series;return s}).filter(s=>s&&s.series==='planet');
+sems.push(...(window.SEMINARS||[]));   /* 2027年以降は共有スプレッドシートから（seminars-sheet.js） */
 const today=new Date();today.setHours(0,0,0,0);
 const pd=s=>{const[y,m,d]=s.split('-').map(Number);return new Date(y,m-1,d)};
 const wd={ja:'日月火水木金土',en:['Sun','Mon','Tue','Wed','Thu','Fri','Sat']};
