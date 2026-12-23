@@ -5,8 +5,8 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <!-- TEST-VERSION: 公開前に削除（検索エンジンに載せない設定） -->
 <meta name="robots" content="noindex, nofollow">
-<title>[テスト版] 系外惑星・惑星形成研究 in 三鷹</title>
-<meta name="claude:search" content="A bilingual (Japanese/English) website for a planet formation and exoplanet research group in Mitaka, Tokyo, aimed at researchers. It lists group members in a photo grid with research themes and personal links, filterable by topic, and shows upcoming and past seminars split by date. Plain academic layout in white with serif headings, like a university lab homepage.">
+<title>[テスト版] 系外惑星研究 in 三鷹</title>
+<meta name="claude:search" content="A bilingual (Japanese/English) website for an exoplanet research group in Mitaka, Tokyo, aimed at researchers. It lists group members in a photo grid with research themes and personal links, filterable by topic, and shows upcoming and past seminars split by date. Plain academic layout in white with serif headings, like a university lab homepage.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Source+Serif+4:opsz,wght@8..60,600&family=Inter:wght@400;500;600&family=Noto+Sans+JP:wght@400;500;700&display=swap">
 <style>
@@ -46,7 +46,7 @@ nav a:hover{color:var(--acc)}
 #lg{border:1px solid var(--line);background:none;color:var(--ink);border-radius:6px;min-height:40px;padding:0 12px;font-size:14px}
 </style>
 <header><div class="w">
-  <a class="brand" href="#top"><span lang="ja">系外惑星・惑星形成研究 in 三鷹</span><span lang="en">Exoplanet &amp; Planet Formation Research in Mitaka</span></a>
+  <a class="brand" href="#top"><span lang="ja">系外惑星研究 in 三鷹</span><span lang="en">Exoplanet Research in Mitaka</span></a>
   <nav>
     <a href="#seminars"><span lang="ja">セミナー</span><span lang="en">Seminars</span></a>
     <a href="#members"><span lang="ja">研究者</span><span lang="en">People</span></a>
@@ -74,10 +74,10 @@ nav a:hover{color:var(--acc)}
 </style>
 <section id="top"><div class="w">
   <div class="box">
-    <h1><span lang="ja">系外惑星・惑星形成研究 in 三鷹</span><span lang="en">Exoplanet and Planet Formation Research<br>in Mitaka, Tokyo, Japan</span></h1>
-    <p lang="ja">国立天文台科学研究部およびアストロバイオロジーセンターに所属する、惑星形成・系外惑星研究者のグループです。<br>
+    <h1><span lang="ja">系外惑星研究 in 三鷹</span><span lang="en">Exoplanet Research<br>in Mitaka, Tokyo, Japan</span></h1>
+    <p lang="ja">国立天文台科学研究部およびアストロバイオロジーセンターに所属する、系外惑星研究者のグループです。<br>
       東京都三鷹市の国立天文台三鷹キャンパスを拠点にしています。</p>
-    <p lang="en">We are planet formation and exoplanet researchers affiliated with the NAOJ Division of Science (DoS) and the Astrobiology Center (ABC), based at the NAOJ Mitaka Campus in Mitaka, Tokyo.</p>
+    <p lang="en">We are exoplanet researchers affiliated with the NAOJ Division of Science (DoS) and the Astrobiology Center (ABC), based at the NAOJ Mitaka Campus in Mitaka, Tokyo.</p>
     <ul class="org">
       <li><a href="https://sci.nao.ac.jp/main/"><span><b lang="ja">国立天文台科学研究部</b><b lang="en">NAOJ Division of Science</b><small>sci.nao.ac.jp</small></span><span class="ar" aria-hidden="true">→</span></a></li>
       <li><a href="https://www.abc-nins.jp/"><span><b lang="ja">アストロバイオロジーセンター</b><b lang="en">Astrobiology Center</b><small>abc-nins.jp</small></span><span class="ar" aria-hidden="true">→</span></a></li>
@@ -237,9 +237,7 @@ $('series').innerHTML=S.series.filter(x=>x.id!=='planet').map(x=>`<div><b>${B(x,
 
 /* members */
 const tp=Object.fromEntries(S.affiliations.map(t=>[t.id,t]));
-const TOP=[{id:'t-pf',name_ja:'惑星形成',name_en:'Planet formation'},{id:'t-ex',name_ja:'系外惑星',name_en:'Exoplanets'}];
-const cat=m=>String(m.theme_ja||'').split(/[：:]/)[0];
-const hit=(m,k)=>{const t=TOP.find(x=>x.id===k);return t?cat(m).includes(t.name_ja):(m.affiliations||[]).includes(k)};
+const hit=(m,k)=>(m.affiliations||[]).includes(k);
 let mf='all';
 const ini=m=>esc((m.name_en||'?').split(/\s+/).map(w=>w[0]).join('').slice(0,2));
 const card=m=>`<div class="p">
@@ -252,7 +250,7 @@ const drawMem=()=>{
     return ms.length?`<div class="grp"><h3>${B(g,'name')}</h3><div class="mem">${ms.map(card).join('')}</div></div>`:''}).join('');
   document.querySelectorAll('#memf .chip').forEach(b=>b.setAttribute('aria-pressed',b.dataset.k===mf));
 };
-$('memf').innerHTML=[{id:'all',name_ja:'すべて',name_en:'All'},...S.affiliations,...TOP].map(x=>`<button class="chip" type="button" data-k="${esc(x.id)}">${B(x,'name')}</button>`).join('');
+$('memf').innerHTML=[{id:'all',name_ja:'すべて',name_en:'All'},...S.affiliations].map(x=>`<button class="chip" type="button" data-k="${esc(x.id)}">${B(x,'name')}</button>`).join('');
 $('memf').addEventListener('click',e=>{const b=e.target.closest('.chip');if(b){mf=b.dataset.k;drawMem()}});
 drawMem();
 

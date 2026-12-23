@@ -27,8 +27,7 @@ PAGE_SIZE = 1000            # 1回の問い合わせで取る件数（14日分�
 SKIP_MEMBERS = {            # 同姓同名が多く、自動では別人ばかり拾う人（手で追加してください）
     "Jinwoo Lee",
 }
-ONLY_CATEGORIES = {         # この人は主分野がこれの論文だけを拾う（同姓同名対策）
-    "Yinhao Wu": {"astro-ph.EP", "astro-ph.SR"},
+ONLY_CATEGORIES = {         # この人は主分野がこれの論文だけを拾う（同姓同名対策）。例: "Taro Yamada": {"astro-ph.EP"},
 }
 API = "https://export.arxiv.org/api/query"
 ADS_API = "https://api.adsabs.harvard.edu/v1/search/query"   # SciX も同じ API

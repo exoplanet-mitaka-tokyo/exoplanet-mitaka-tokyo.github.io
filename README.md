@@ -58,8 +58,7 @@ If git reports a "conflict", contact an owner rather than trying to fix it alone
 - **When a new member joins:**
   Add a new block to `members.js` (copy an existing block and edit it; separate blocks with a blank line).
   - `区分` is the group: 教員 / 研究員 (or ポスドク) / 学生.
-  - `Name:` should be written exactly as it appears on the person's papers (including any middle initial, e.g. `Taichi K. Watanabe`). This name is used for the arXiv search and for bolding.
-  - Start `テーマ:` with 惑星形成 or 系外惑星 followed by `：` so that the topic filter buttons work.
+  - `Name:` should be written exactly as it appears on the person's papers (including any middle initial, e.g. `John H. Livingston`). This name is used for the arXiv search and for bolding.
   - The weekly job only looks back 14 days, so older papers by the new member are not added automatically. Add them to `papers.js` by hand, or temporarily increase `LOOKBACK_DAYS` in `tools/update_papers.py` and run the workflow manually from the Actions tab.
 
 - **When a member leaves:**
