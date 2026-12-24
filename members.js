@@ -38,7 +38,7 @@ URL:
 Name: Masahiro Ikoma
 職位: 教授／アストロバイオロジーセンター長
 Position: Professor / Director, Astrobiology Center
-所属: 科学研究部, ABC
+所属: ABC, 科学研究部
 テーマ: 惑星形成・進化、系外惑星大気、Ariel計画
 Theme: planet formation and evolution, formation of atmospheres, exoplanet atmospheres, Ariel mission
 URL: https://researchmap.jp/m_ikoma
@@ -104,7 +104,7 @@ URL: https://sites.google.com/view/website-kohno/home
 Name: Yuichi Ito
 職位: 特任助教（国立天文台併任）
 Position: Project Assistant Professor (concurrent: Astrobiology Center)
-所属: ABC
+所属: ABC, 科学研究部
 テーマ: 惑星大気、マグマオーシャン惑星、大気散逸
 Theme: planetary atmospheres, magma-ocean planets, atmospheric escape
 URL: https://www2.nao.ac.jp/~open-info/reslist/detail/ITO_Yuichi/ITO_Yuichi.htm
