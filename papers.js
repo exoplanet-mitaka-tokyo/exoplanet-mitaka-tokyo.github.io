@@ -24,6 +24,12 @@
    ===================================================================== */
 
 window.PAPERS_TEXT = `
+日付: 2026/12/23
+タイトル: A Simplified Analytical Model for Auroral Radio Emission in Gas Giants and Ultracool Dwarfs
+著者: Asa Satyagraha, Tomoki Kimura, Yuka Fujii, et al.
+雑誌: arXiv:2612.38427
+URL: https://arxiv.org/abs/2612.38427
+
 日付: 2026/12/12
 タイトル: Discovery of Two Brown-dwarf Companions around LSPM J1534+1800 and LSPM J2043+0445 from the Subaru/IRD Strategic Program Combined with Gaia Astrometry
 著者: Takuya Takarada, Qier An, Taichi Uyama, …, Teruyuki Hirano, Masayuki Kuzuhara, Takayuki Kotani, Jun Nishikawa, Eiichiro Kokubo, et al.
