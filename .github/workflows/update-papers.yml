@@ -1,9 +1,9 @@
-# 毎週月曜 0:00（日本時間）に arXiv を検索して papers.js を更新し、出版済みの論文は雑誌情報に書き換える
+# 火〜土の 0:17（日本時間）に arXiv を検索して papers.js を更新し、出版済みの論文は雑誌情報に書き換える
 name: Update papers
 
 on:
   schedule:
-    - cron: "0 15 * * 0"   # UTC の日曜 15:00 = 日本時間の月曜 0:00
+    - cron: "17 15 * * 1-5"   # UTC の月〜金 15:17 = 日本時間の火〜土 0:17（月〜金午前の arXiv 新着を半日後に反映）
   workflow_dispatch:        # Actions の画面から手動でも実行できるようにする
 
 permissions:
@@ -31,4 +31,5 @@ jobs:
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add papers.js
           git commit -m "Update papers.js from arXiv ($(date -u +%Y-%m-%d))"
+          git pull --rebase
           git push

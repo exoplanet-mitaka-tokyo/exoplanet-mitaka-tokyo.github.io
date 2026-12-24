@@ -11,7 +11,7 @@
 - **An editor (member) leaves:** an owner removes them from the organization (**People** → select the person → **Remove from organization**).
 - **An owner leaves:** first promote a successor to owner (**People** → select the person → **Change role** → **Owner**), then remove the leaving owner. Owners cannot change their own role, so the successor must be promoted before the leaving owner is removed.
 - Keep **at least two owners** at all times, so that the site never becomes unmanageable.
-- If the leaving person registered the ADS/SciX API key used for the weekly update, the successor should create their own key on SciX and overwrite the `ADS_API_TOKEN` secret (organization **Settings** → **Secrets and variables** → **Actions**).
+- If the leaving person registered the ADS/SciX API key used for the automatic paper update, the successor should create their own key on SciX and overwrite the `ADS_API_TOKEN` secret (organization **Settings** → **Secrets and variables** → **Actions**).
 
 ## Seminars from the shared spreadsheet
 
@@ -56,7 +56,7 @@ The website is updated automatically about a minute after `git push`.
 You can check the progress in the **Actions** tab.
 
 ### If `git push` is rejected
-This usually means someone else (or the weekly update job) changed the repository after your last `git pull`. Run:
+This usually means someone else (or an automatic update job) changed the repository after your last `git pull`. Run:
 ```bash
 git pull
 git push
@@ -69,17 +69,26 @@ If git reports a "conflict", contact an owner rather than trying to fix it alone
   Add a new block to `members.js` (copy an existing block and edit it; separate blocks with a blank line).
   - `区分` is the group: 教員 / 研究員 (or ポスドク) / 学生.
   - `Name:` should be written exactly as it appears on the person's papers (including any middle initial, e.g. `John H. Livingston`). This name is used for the arXiv search and for bolding.
-  - The weekly job only looks back 14 days, so older papers by the new member are not added automatically. Add them to `papers.js` by hand, or temporarily increase `LOOKBACK_DAYS` in `tools/update_papers.py` and run the workflow manually from the Actions tab.
+  - The paper update job only looks back 14 days, so older papers by the new member are not added automatically. Add them to `papers.js` by hand, or temporarily increase `LOOKBACK_DAYS` in `tools/update_papers.py` and run the workflow manually from the Actions tab.
 
 - **When a member leaves:**
   Remove their block from `members.js` and add their English name (as written in `Name:`) as one line in `former-members.js`.
   Their name will stay bold in the paper list, but they will no longer appear in the people list or be searched on arXiv.
+
+- **Member photos:**
+  Put a JPEG in the `photos/` folder named `familyname-givenname.jpg`, made from the English `Name:` in `members.js`: all lowercase, accents removed, the last word as the family name and the first word as the given name (e.g. `Yuka Fujii` → `fujii-yuka.jpg`, `John H. Livingston` → `livingston-john.jpg`, `Gabriel Teixeira Guimarães` → `guimaraes-gabriel.jpg`). It is shown automatically; nothing needs to be written in `members.js`. If there is no such file, initials are shown instead.
+  - The name must match exactly: lowercase `.jpg` (not `.JPG`, `.jpeg` or `.png`). GitHub Pages is case-sensitive.
+  - To use a file with a different name, write it in the member's `写真:` field; that takes priority.
+  - Photos are shown in a 4:5 portrait frame (88 × 110 px); about 400 × 500 px is enough.
 
 - **When adding seminar information:**
   Add a new block to `seminars.js` (copy an existing block and edit it; separate blocks with a blank line).
   - Fields: `日付` (e.g. 2027/1/18), `時間`, `種類` (Planet seminar), `講演者`, `所属`, `タイトル`, `場所`, `担当`, and optionally `備考`, `スライド`, `アブストラクト`.
   - Blocks can be in any order. Once the date has passed, the seminar automatically moves to the past seminars page (`seminars.html`).
   - Do not use backquotes (`) or `${` in the text.
+
+- **Automatic paper list update:**
+  A GitHub Actions job (**Update papers**) runs Tuesday–Saturday at 0:17 JST, about half a day after each arXiv announcement (Monday–Friday mornings JST). It searches astro-ph for papers by current members from the last 14 days, adds them to `papers.js`, and replaces arXiv info with journal info once a paper is published (via the SciX/ADS API). Because it may change `papers.js` on any weekday, always `git pull` before editing `papers.js` by hand.
 
 - **If a paper by someone else with the same name is added:**
   Delete that entry from `papers.js` and add its arXiv ID to `tools/papers-exclude.txt`.

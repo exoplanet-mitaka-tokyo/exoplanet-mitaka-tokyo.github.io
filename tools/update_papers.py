@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """
 arXiv から研究者（members.js）の新着論文を探して papers.js に追記するスクリプト。
-GitHub Actions から週1回実行される想定（手元で python3 tools/update_papers.py としても動きます）。
+GitHub Actions から火〜土の毎日（日本時間 0:17）実行される想定（手元で python3 tools/update_papers.py としても動きます）。
 
 ・astro-ph.EP / SR / IM に最近 LOOKBACK_DAYS 日間に投稿された論文を、まとめて取ってきます
   （クロスリストも含む。問い合わせは数回だけで、arXiv への負荷が小さい）。
@@ -22,7 +22,7 @@ PAPERS = ROOT / "papers.js"
 EXCLUDE = ROOT / "tools" / "papers-exclude.txt"
 
 CATEGORIES = ["astro-ph.EP", "astro-ph.SR", "astro-ph.IM"]  # この分野（クロスリスト含む）から探す
-LOOKBACK_DAYS = 14          # 何日前の投稿までさかのぼって探すか（週1回実行なら少し余裕をもたせる）
+LOOKBACK_DAYS = 14          # 何日前の投稿までさかのぼって探すか（毎日実行だが、実行の失敗や arXiv の遅れに備えて余裕をもたせる）
 PAGE_SIZE = 1000            # 1回の問い合わせで取る件数（14日分はふつう1回で取りきれる）
 SKIP_MEMBERS = {            # 同姓同名が多く、自動では別人ばかり拾う人（手で追加してください）
     "Jinwoo Lee",
@@ -69,7 +69,7 @@ def fetch(params):
     """arXiv API に1回問い合わせる。断られたら間隔を広げて再試行し、だめなら止める"""
     url = API + "?" + urllib.parse.urlencode(params)
     req = urllib.request.Request(url, headers={
-        "User-Agent": "exoplanet-mitaka-tokyo.github.io weekly paper list (GitHub Actions)"})
+        "User-Agent": "exoplanet-mitaka-tokyo.github.io paper list (GitHub Actions)"})
     wait = 20
     for attempt in range(6):
         try:

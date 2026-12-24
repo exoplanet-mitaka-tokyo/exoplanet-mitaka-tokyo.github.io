@@ -193,6 +193,7 @@ S.affiliations=S.affiliations||[];
     const g=pick(S.groups,m.group);m.group=g?g.id:(S.groups[S.groups.length-1]||{}).id;
     m.affiliations=String(m.aff||'').split(/[,、，/]/).map(a=>pick(S.affiliations,a)).filter(Boolean).map(a=>a.id);
     if(m.photo&&!/[\/:]/.test(m.photo))m.photo='photos/'+m.photo;
+    if(!m.photo){const w=String(m.name_en||'').normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase().replace(/[^a-z0-9\s-]/g,'').split(/\s+/).filter(Boolean);if(w.length)m.photo='photos/'+(w.length>1?w[w.length-1]+'-'+w[0]:w[0])+'.jpg';}  /* 写真の自動対応：英語名 Yuka Fujii → photos/fujii-yuka.jpg */
     return m}).filter(Boolean);
   S.members=S.members||[];
   /* papers.js */
@@ -254,7 +255,7 @@ const hit=(m,k)=>(m.affiliations||[]).includes(k);
 let mf='all';
 const ini=m=>esc((m.name_en||'?').split(/\s+/).map(w=>w[0]).join('').slice(0,2));
 const card=m=>`<div class="p">
-${m.photo?`<img src="${esc(m.photo)}" alt="" loading="lazy">`:`<div class="ph" aria-hidden="true">${ini(m)}</div>`}
+${m.photo?`<img src="${esc(m.photo)}" alt="" loading="lazy" onerror="this.replaceWith(this.nextElementSibling.content.cloneNode(true))"><template><div class="ph" aria-hidden="true">${ini(m)}</div></template>`:`<div class="ph" aria-hidden="true">${ini(m)}</div>`}
 <div><div class="n">${m.url?`<a href="${esc(m.url)}">${B(m,'name')}</a>`:B(m,'name')}</div>
 <div class="r">${B(m,'position')}</div><div class="th">${B(m,'theme')}</div>
 <div class="tg">${(m.affiliations||[]).map(t=>tp[t]?`<span>${tp[t].short_ja||tp[t].short_en?B(tp[t],'short'):B(tp[t],'name')}</span>`:'').join('')}</div></div></div>`;
