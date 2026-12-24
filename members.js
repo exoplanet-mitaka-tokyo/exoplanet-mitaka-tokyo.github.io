@@ -104,7 +104,7 @@ URL: https://sites.google.com/view/website-kohno/home
 Name: Yuichi Ito
 職位: 特任助教（国立天文台併任）
 Position: Project Assistant Professor (concurrent: Astrobiology Center)
-所属: ABC, 科学研究部
+所属: ABC
 テーマ: 惑星大気、マグマオーシャン惑星、大気散逸
 Theme: planetary atmospheres, magma-ocean planets, atmospheric escape
 URL: https://www2.nao.ac.jp/~open-info/reslist/detail/ITO_Yuichi/ITO_Yuichi.htm
