@@ -35,15 +35,16 @@ series: [
 
 /* ---------------- メンバー / Members ----------------
    メンバー本人の情報は members.js に書きます。
-   ここは区分・所属の表示名だけ（members.js の「区分」「所属」はここの keys のどれかに一致させる） */
+   ここは区分・所属の表示名だけ（members.js の「区分」「所属」はここの keys のどれかに一致させる）
+   所属の name は上の絞り込みボタンと各メンバーのカードに表示されます（short があればカードは short） */
 groups: [
   { id:"staff",   name_ja:"教員", name_en:"Faculty", keys:["教員","スタッフ","staff","faculty"] },
   { id:"postdoc", name_ja:"研究員", name_en:"Postdoctoral Researchers", keys:["ポスドク","研究員","PD","特任研究員","postdoc","postdocs"] },
   { id:"student", name_ja:"大学院生",     name_en:"Graduate Students", keys:["学生","大学院生","student"] }
 ],
 affiliations: [
-  { id:"abc",  name_ja:"アストロバイオロジーセンター", name_en:"Astrobiology Center", keys:["ABC","アストロバイオロジーセンター","Astrobiology Center"] },
-  { id:"naoj", name_ja:"国立天文台科学研究部", name_en:"NAOJ Division of Science", keys:["科学研究部","NAOJ","国立天文台"] }
+  { id:"abc",  name_ja:"アストロバイオロジーセンター (ABC)", name_en:"Astrobiology Center (ABC)", short_ja:"ABC", short_en:"ABC", keys:["ABC","アストロバイオロジーセンター","Astrobiology Center"] },
+  { id:"naoj", name_ja:"国立天文台科学研究部", name_en:"NAOJ Division of Science (NAOJ DoS)", keys:["NAOJ DoS","DoS","科学研究部","NAOJ","国立天文台"] }
 ],
 
 /* ---------------- リンク・連絡先 / Links & contact ---------------- */

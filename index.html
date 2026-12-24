@@ -257,7 +257,7 @@ const card=m=>`<div class="p">
 ${m.photo?`<img src="${esc(m.photo)}" alt="" loading="lazy">`:`<div class="ph" aria-hidden="true">${ini(m)}</div>`}
 <div><div class="n">${m.url?`<a href="${esc(m.url)}">${B(m,'name')}</a>`:B(m,'name')}</div>
 <div class="r">${B(m,'position')}</div><div class="th">${B(m,'theme')}</div>
-<div class="tg">${(m.affiliations||[]).map(t=>tp[t]?`<span>${B(tp[t],'name')}</span>`:'').join('')}</div></div></div>`;
+<div class="tg">${(m.affiliations||[]).map(t=>tp[t]?`<span>${tp[t].short_ja||tp[t].short_en?B(tp[t],'short'):B(tp[t],'name')}</span>`:'').join('')}</div></div></div>`;
 const drawMem=()=>{
   $('mlist').innerHTML=S.groups.map(g=>{const ms=S.members.filter(m=>m.group===g.id&&(mf==='all'||hit(m,mf)));
     return ms.length?`<div class="grp"><h3>${B(g,'name')}</h3><div class="mem">${ms.map(card).join('')}</div></div>`:''}).join('');

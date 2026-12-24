@@ -12,7 +12,7 @@
      区分     : 教員 / ポスドク / 学生
      名前     : 日本語の名前          Name     : 英語の名前
      職位     : 例) 准教授            Position : 例) Associate Professor
-     所属     : 科学研究部 / ABC（両方なら「科学研究部, ABC」）
+     所属     : NAOJ DoS / ABC（両方なら「ABC, NAOJ DoS」）
      テーマ   : 研究テーマ（日本語）  Theme    : 研究テーマ（英語）
      URL      : 個人ページ（名前がリンクになります）
      写真     : photos フォルダに入れた画像のファイル名（例 tanaka.jpg）。
@@ -27,7 +27,7 @@ window.MEMBERS_TEXT = `
 Name: Eiichiro Kokubo
 職位: 教授（本務：天文シミュレーションプロジェクト）
 Position: Professor (primary: Center for Computational Astrophysics)
-所属: 科学研究部
+所属: NAOJ DoS
 テーマ: 惑星形成、N体計算、微惑星集積、巨大衝突、月形成
 Theme: planet formation, N-body simulations, planetesimal accretion, giant impacts, Moon formation
 URL: 
@@ -38,7 +38,7 @@ URL:
 Name: Masahiro Ikoma
 職位: 教授／アストロバイオロジーセンター長
 Position: Professor / Director, Astrobiology Center
-所属: ABC, 科学研究部
+所属: ABC, NAOJ DoS
 テーマ: 惑星形成・進化、系外惑星大気、Ariel計画
 Theme: planet formation and evolution, formation of atmospheres, exoplanet atmospheres, Ariel mission
 URL: https://researchmap.jp/m_ikoma
@@ -60,7 +60,7 @@ URL:
 Name: Yuka Fujii
 職位: 准教授
 Position: Associate Professor
-所属: 科学研究部
+所属: NAOJ DoS
 テーマ: 惑星大気・表面の観測的特徴付け、ハビタブル惑星
 Theme: characterization of exoplanet atmospheres and surfaces, habitable planets
 URL: https://yukafujii-astro.github.io
@@ -93,7 +93,7 @@ URL:
 Name: Kazumasa Ohno
 職位: 特任助教（国立天文台フェロー）
 Position: Project Assistant Professor (NAOJ Fellow)
-所属: 科学研究部
+所属: NAOJ DoS
 テーマ: 雲・ヘイズの理論、惑星大気、惑星形成、JWST観測
 Theme: theory of clouds and hazes, planetary atmospheres, planet formation, JWST observations
 URL: https://sites.google.com/view/website-kohno/home
@@ -137,7 +137,7 @@ URL:
 Name: Keiko Hamano
 職位: 日本学術振興会特別研究員
 Position: JSPS Research Fellow
-所属: 科学研究部
+所属: NAOJ DoS
 テーマ: マグマオーシャンと初期大気、地球型惑星の大気の多様性
 Theme: magma oceans and early atmospheres, diversity of terrestrial planet atmospheres
 URL: 
@@ -170,7 +170,7 @@ URL:
 Name: Taiki Kagetani
 職位: 東京大学 総合文化研究科 D3（受託）
 Position: PhD student (D3), Graduate School of Arts and Sciences, University of Tokyo
-所属: 科学研究部
+所属: NAOJ DoS
 テーマ: ガス惑星の熱進化、視線速度・トランジット探査
 Theme: thermal evolution of gas giants, radial-velocity and transit observations
 URL: 
@@ -181,7 +181,7 @@ URL:
 Name: Gabriel Teixeira Guimarães
 職位: 総研大 天文科学コース D3
 Position: Doctor's student (D3), SOKENDAI
-所属: 科学研究部
+所属: NAOJ DoS
 テーマ: 惑星系の軌道安定性、衛星の軌道力学
 Theme: orbital stability of planetary systems, satellite dynamics
 URL: 
@@ -192,7 +192,7 @@ URL:
 Name: Yuki Kambara
 職位: 東京大学 天文学専攻 D3
 Position: Doctor's student (D3), Astronomy, University of Tokyo
-所属: 科学研究部
+所属: NAOJ DoS
 テーマ: 微惑星リングからの原始惑星形成
 Theme: growth of protoplanets in planetesimal rings
 URL: 
@@ -203,7 +203,7 @@ URL:
 Name: Yuichiro Ishida
 職位: 東京大学 天文学専攻 D1
 Position: Doctor's student (D1), Astronomy, University of Tokyo
-所属: 科学研究部
+所属: NAOJ DoS
 テーマ: 巨大衝突段階を予測する機械学習モデル
 Theme: machine-learning models of the giant impact stage
 URL: 
@@ -214,7 +214,7 @@ URL:
 Name: Ibuki Tsuji
 職位: 東京大学 地球惑星科学専攻 M2
 Position: Master's student (M2), Earth and Planetary Science, University of Tokyo
-所属: 科学研究部
+所属: NAOJ DoS
 テーマ: ガス惑星の熱進化
 Theme: thermal evolution of gas giants
 URL: 
@@ -236,7 +236,7 @@ URL:
 Name: Xingyi Guo
 職位: 東京大学 天文学専攻 M2
 Position: Master's student (M2), Astronomy, University of Tokyo
-所属: 科学研究部
+所属: NAOJ DoS
 テーマ: 
 Theme: 
 URL: 
@@ -247,7 +247,7 @@ URL:
 Name: Haruki Robert Katayama
 職位: 東京大学 地球惑星科学専攻 M1
 Position: Master's student (M1), Earth and Planetary Science, University of Tokyo
-所属: 科学研究部
+所属: NAOJ DoS
 テーマ: 
 Theme: 
 URL: 
@@ -258,7 +258,7 @@ URL:
 Name: Shinichiro Katsuoka
 職位: 東京大学 地球惑星科学専攻 M1
 Position: Master's student (M1), Earth and Planetary Science, University of Tokyo
-所属: 科学研究部
+所属: NAOJ DoS
 テーマ: 
 Theme: 
 URL: 
@@ -280,7 +280,7 @@ URL:
 Name: Jinwoo Lee
 職位: 東京大学 地球惑星科学専攻 M1
 Position:Master's student (M1), Earth and Planetary Science, University of Tokyo
-所属: 科学研究部
+所属: NAOJ DoS
 テーマ: 
 Theme: 
 URL: 
