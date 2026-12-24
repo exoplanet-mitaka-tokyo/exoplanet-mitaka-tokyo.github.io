@@ -44,7 +44,7 @@ groups: [
 ],
 affiliations: [
   { id:"abc",  name_ja:"アストロバイオロジーセンター (ABC)", name_en:"Astrobiology Center (ABC)", short_ja:"ABC", short_en:"ABC", keys:["ABC","アストロバイオロジーセンター","Astrobiology Center"] },
-  { id:"naoj", name_ja:"国立天文台科学研究部", name_en:"NAOJ Division of Science (NAOJ DoS)", keys:["NAOJ DoS","DoS","科学研究部","NAOJ","国立天文台"] }
+  { id:"naoj", name_ja:"国立天文台科学研究部", name_en:"NAOJ Division of Science (NAOJ DoS)", short_ja:"国立天文台科学研究部", short_en:"NAOJ DoS", keys:["NAOJ DoS","DoS","科学研究部","NAOJ","国立天文台"] }
 ],
 
 /* ---------------- リンク・連絡先 / Links & contact ---------------- */
