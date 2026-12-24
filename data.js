@@ -17,16 +17,20 @@ updated: "2026-12-14",
 series: [
   { id:"planet", keys:["planet","Planet seminar","惑星セミナー"], name_ja:"惑星セミナー", name_en:"Planet seminar",
     desc_ja:"科学研究部惑星グループ主催のセミナー", desc_en:"Seminar series hosted by the planet group of the NAOJ Division of Science",
-    when_ja:"月曜 13:00〜", when_en:"Mondays 13:00–" },
+    when_ja:"月曜 13:00〜", when_en:"Mondays 13:00–",
+    org_ja:"DoS惑星グループ", org_en:"DoS Planet Group" },
   { id:"jc", keys:["jc","Journal club","ジャーナルクラブ"], name_ja:"Journal club", name_en:"Journal club",
-    desc_ja:"新着論文の紹介と議論", desc_en:"Introduction and discussion of new papers",
-    when_ja:"木曜 12:00〜", when_en:"Thursdays 12:00–" },
+    desc_ja:"", desc_en:"",
+    when_ja:"木曜 12:00〜", when_en:"Thursdays 12:00–",
+    org_ja:"DoS惑星グループ", org_en:"DoS Planet Group" },
   { id:"zemi", keys:["zemi","系外惑星ゼミ","ゼミ","Exoplanet Zemi","Exoplanet seminar"], name_ja:"系外惑星ゼミ", name_en:"Exoplanet seminar",
-    desc_ja:"系外惑星にフォーカスした議論", desc_en:"Discussions focused on exoplanets",
-    when_ja:"月曜 10:00〜", when_en:"Mondays 10:00–" },
+    desc_ja:"", desc_en:"",
+    when_ja:"月曜 10:00〜", when_en:"Mondays 10:00–",
+    org_ja:"有志", org_en:"Volunteers" },
   { id:"ir", keys:["ir","赤外ゼミ","Infrared seminar"], name_ja:"赤外ゼミ", name_en:"Infrared seminar",
     desc_ja:"", desc_en:"",
-    when_ja:"", when_en:"" }
+    when_ja:"火曜 15:30〜", when_en:"Tuesdays 15:30–",
+    org_ja:"ABC", org_en:"ABC" }
 ],
 
 /* ---------------- メンバー / Members ----------------
